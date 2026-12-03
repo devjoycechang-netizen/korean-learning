@@ -5,7 +5,6 @@ let selectedWord = null;
 
 const vocabularyTabs = document.getElementById("vocabularyTabs");
 const vocabularyList = document.getElementById("vocabularyList");
-const vocabularyDetail = document.getElementById("vocabularyDetail");
 const vocabularyCount = document.getElementById("vocabularyCount");
 const vocabularySearch = document.getElementById("vocabularySearch");
 
@@ -25,7 +24,8 @@ async function loadVocabulary() {
 
     } catch (error) {
         console.error("單字資料載入失敗：", error);
-        vocabularyList.textContent = "單字資料載入失敗，請確認 vocabulary.json 是否正確。";
+        vocabularyList.textContent =
+            "單字資料載入失敗，請確認 vocabulary.json 是否正確。";
     }
 }
 
@@ -49,10 +49,10 @@ function renderVocabularyTabs() {
     allButton.className = currentCategory === "all" ? "active" : "";
 
     allButton.addEventListener("click", () => {
+        closeVocabularyDetail();
         currentCategory = "all";
         renderVocabularyTabs();
         renderVocabularyList();
-        resetVocabularyDetail();
     });
 
     vocabularyTabs.appendChild(allButton);
@@ -65,10 +65,10 @@ function renderVocabularyTabs() {
             currentCategory === category.category ? "active" : "";
 
         button.addEventListener("click", () => {
+            closeVocabularyDetail();
             currentCategory = category.category;
             renderVocabularyTabs();
             renderVocabularyList();
-            resetVocabularyDetail();
         });
 
         vocabularyTabs.appendChild(button);
@@ -111,8 +111,13 @@ function renderVocabularyList() {
     }
 
     words.forEach(item => {
+        const wrapper = document.createElement("div");
+        wrapper.className = "vocabulary-card-wrapper";
+
         const card = document.createElement("button");
         card.className = "vocabulary-card";
+        card.type = "button";
+        card.setAttribute("aria-expanded", "false");
 
         const word = document.createElement("span");
         word.className = "vocabulary-card-word";
@@ -126,66 +131,76 @@ function renderVocabularyList() {
         meaning.className = "vocabulary-card-meaning";
         meaning.textContent = item.meaning;
 
-        card.append(word, roman, meaning);
+        const hint = document.createElement("span");
+        hint.className = "vocabulary-card-hint";
+        hint.textContent = "點擊聽發音";
+
+        card.append(word, roman, meaning, hint);
+
+        const detail = document.createElement("div");
+        detail.className = "vocabulary-inline-detail";
+        detail.hidden = true;
+
+        const divider = document.createElement("div");
+        divider.className = "vocabulary-inline-divider";
+
+        const category = document.createElement("p");
+        category.innerHTML = `<strong>分類：</strong>${item.categoryName}`;
+
+        const description = document.createElement("p");
+        description.textContent = item.description;
+
+        detail.append(divider, category, description);
 
         card.addEventListener("click", () => {
-            showVocabularyDetail(item);
+            if (selectedWord === item) {
+                closeVocabularyDetail();
+                return;
+            }
+
+            openVocabularyDetail(item, wrapper, detail, card);
         });
 
-        vocabularyList.appendChild(card);
+        wrapper.append(card, detail);
+        vocabularyList.appendChild(wrapper);
     });
 }
 
-// 顯示單字詳細資訊
-function showVocabularyDetail(item) {
+// 展開單字資訊並播放
+function openVocabularyDetail(item, wrapper, detail, card) {
+    closeVocabularyDetail();
+
     selectedWord = item;
 
-    vocabularyDetail.innerHTML = "";
+    wrapper.classList.add("active");
+    card.classList.add("active");
+    card.setAttribute("aria-expanded", "true");
+    detail.hidden = false;
 
-    const word = document.createElement("div");
-    word.className = "vocabulary-detail-word";
-    word.textContent = item.word;
-
-    const roman = document.createElement("h3");
-    roman.textContent = item.roman;
-
-    const meaning = document.createElement("p");
-    meaning.className = "vocabulary-detail-meaning";
-    meaning.textContent = `中文意思：${item.meaning}`;
-
-    const category = document.createElement("p");
-    category.textContent = `分類：${item.categoryName}`;
-
-    const description = document.createElement("p");
-    description.textContent = item.description;
-
-    const playButton = document.createElement("button");
-    playButton.className = "primary-btn";
-    playButton.textContent = "🔊 播放發音";
-
-    playButton.addEventListener("click", () => {
-        speakVocabulary(item.word);
-    });
-
-    vocabularyDetail.append(
-        word,
-        roman,
-        meaning,
-        category,
-        description,
-        playButton
-    );
+    speakVocabulary(item.word);
 }
 
-// 清除詳細資訊
-function resetVocabularyDetail() {
-    selectedWord = null;
+// 收合目前展開的單字
+function closeVocabularyDetail() {
+    window.speechSynthesis?.cancel();
 
-    vocabularyDetail.innerHTML = `
-        <div class="vocabulary-detail-word">가</div>
-        <h3>請選擇一個單字</h3>
-        <p>點擊上方單字卡片，即可查看詳細資訊。</p>
-    `;
+    document.querySelectorAll(".vocabulary-card-wrapper").forEach(wrapper => {
+        wrapper.classList.remove("active");
+
+        const card = wrapper.querySelector(".vocabulary-card");
+        const detail = wrapper.querySelector(".vocabulary-inline-detail");
+
+        if (card) {
+            card.classList.remove("active");
+            card.setAttribute("aria-expanded", "false");
+        }
+
+        if (detail) {
+            detail.hidden = true;
+        }
+    });
+
+    selectedWord = null;
 }
 
 // 播放韓文單字
@@ -194,6 +209,8 @@ function speakVocabulary(word) {
         alert("目前瀏覽器不支援語音播放功能。");
         return;
     }
+
+    window.speechSynthesis.cancel();
 
     const voices = window.speechSynthesis.getVoices();
 
@@ -206,8 +223,6 @@ function speakVocabulary(word) {
         return;
     }
 
-    window.speechSynthesis.cancel();
-
     const speech = new SpeechSynthesisUtterance(word);
     speech.lang = "ko-KR";
     speech.voice = koreanVoice;
@@ -218,8 +233,8 @@ function speakVocabulary(word) {
 
 // 搜尋單字
 vocabularySearch.addEventListener("input", () => {
+    closeVocabularyDetail();
     renderVocabularyList();
-    resetVocabularyDetail();
 });
 
 // 初始化
