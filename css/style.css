@@ -2001,3 +2001,149 @@ body {
         font-size: 14px;
     }
 }
+
+
+/* ================================
+   韓文字母：卡片內展開詳細資訊
+================================ */
+
+.alphabet-grid {
+    align-items: start;
+}
+
+.alphabet-card-wrapper {
+    min-width: 0;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #fff;
+    border: 2px solid #f3dce5;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.alphabet-card-wrapper.active {
+    border-color: #e78ba9;
+    box-shadow: 0 4px 14px rgba(220, 120, 155, 0.15);
+}
+
+.alphabet-card-wrapper .alphabet-card {
+    width: 100%;
+    min-height: 115px;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0;
+    padding: 15px 8px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.alphabet-card-wrapper .alphabet-card.active,
+.alphabet-card-wrapper.active .alphabet-card {
+    background: #fff0f5;
+}
+
+.alphabet-card-hint {
+    font-size: 11px;
+    color: #b47b91;
+    margin-top: 3px;
+}
+
+.alphabet-inline-detail {
+    padding: 0 12px 15px;
+    text-align: center;
+    animation: alphabetDetailShow 0.2s ease;
+}
+
+.alphabet-inline-detail[hidden] {
+    display: none;
+}
+
+.inline-detail-divider {
+    height: 1px;
+    background: #f1d8e2;
+    margin-bottom: 12px;
+}
+
+.alphabet-inline-detail h3 {
+    color: #bd6686;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.alphabet-inline-detail p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 6px 0;
+    color: #555;
+    overflow-wrap: anywhere;
+}
+
+.inline-detail-example {
+    background: #fff3f7;
+    border-radius: 10px;
+    padding: 10px 6px;
+    margin-top: 12px;
+}
+
+.inline-detail-example span {
+    display: block;
+    font-size: 12px;
+    color: #a77b8b;
+    margin-bottom: 5px;
+}
+
+.inline-detail-example strong {
+    display: block;
+    font-size: 27px;
+    color: #bd6686;
+}
+
+.inline-detail-example p {
+    margin: 3px 0;
+}
+
+@keyframes alphabetDetailShow {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .alphabet-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .alphabet-card-wrapper .alphabet-card {
+        min-height: 100px;
+    }
+
+    .alphabet-inline-detail {
+        padding: 0 7px 12px;
+    }
+
+    .alphabet-inline-detail p {
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .alphabet-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}

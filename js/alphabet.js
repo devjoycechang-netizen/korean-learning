@@ -58,6 +58,11 @@ function selectCategory(categoryName) {
     currentCategory = categoryName;
     selectedCharacter = null;
 
+    // 停止目前語音
+    if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+    }
+
     document.querySelectorAll(".alphabet-tab").forEach(button => {
 
         button.classList.toggle(
@@ -75,9 +80,6 @@ function selectCategory(categoryName) {
 
     renderAlphabetList(category.items);
 
-    document.getElementById("alphabetDetail").innerHTML =
-        "<p>請點選上方任一個字母，查看詳細資訊。</p>";
-
 }
 
 // 顯示字母卡片
@@ -89,45 +91,32 @@ function renderAlphabetList(items) {
 
     items.forEach(item => {
 
+        // 卡片外層
+        const wrapper = document.createElement("div");
+        wrapper.className = "alphabet-card-wrapper";
+
+        // 字母按鈕
         const card = document.createElement("button");
 
+        card.type = "button";
         card.className = "alphabet-card";
+
         card.innerHTML = `
             <span class="alphabet-character">${item.char}</span>
             <span class="alphabet-roman">${item.roman}</span>
+            <span class="alphabet-card-hint">點擊聽發音</span>
         `;
 
-        card.addEventListener("click", () => {
+        // 詳細資訊區
+        const detail = document.createElement("div");
 
-            selectedCharacter = item;
+        detail.className = "alphabet-inline-detail";
+        detail.hidden = true;
 
-            document.querySelectorAll(".alphabet-card").forEach(
-                element => element.classList.remove("active")
-            );
+        detail.innerHTML = `
+            <div class="inline-detail-divider"></div>
 
-            card.classList.add("active");
-
-            showAlphabetDetail(item);
-
-        });
-
-        list.appendChild(card);
-
-    });
-
-}
-
-// 顯示字母詳細資訊
-function showAlphabetDetail(item) {
-
-    const detail = document.getElementById("alphabetDetail");
-
-    detail.innerHTML = `
-        <div class="detail-character">${item.char}</div>
-
-        <h2>${item.name}</h2>
-
-        <div class="detail-info">
+            <h3>${item.name}</h3>
 
             <p>
                 <strong>羅馬拼音：</strong>
@@ -139,24 +128,75 @@ function showAlphabetDetail(item) {
                 ${item.description}
             </p>
 
-            <div class="detail-example">
+            <div class="inline-detail-example">
                 <span>發音示範</span>
                 <strong>${item.example}</strong>
                 <p>${item.exampleRoman}</p>
                 <p>${item.exampleMeaning}</p>
             </div>
+        `;
 
-            <button class="speak-button" id="speakButton">
-                🔊 播放韓文發音
-            </button>
+        // 點擊字母
+        card.addEventListener("click", () => {
 
-        </div>
-    `;
+            const isSameCharacter =
+                selectedCharacter === item;
 
-    document.getElementById("speakButton").addEventListener(
-        "click",
-        () => speakKorean(item.example)
-    );
+            // 停止前一個發音
+            if ("speechSynthesis" in window) {
+                window.speechSynthesis.cancel();
+            }
+
+            // 關閉所有卡片
+            document.querySelectorAll(".alphabet-card-wrapper").forEach(
+                element => {
+                    element.classList.remove("active");
+
+                    const detailArea = element.querySelector(
+                        ".alphabet-inline-detail"
+                    );
+
+                    if (detailArea) {
+                        detailArea.hidden = true;
+                    }
+
+                    const button = element.querySelector(
+                        ".alphabet-card"
+                    );
+
+                    if (button) {
+                        button.setAttribute("aria-expanded", "false");
+                    }
+                }
+            );
+
+            // 再次點擊相同字母：收合卡片
+            if (isSameCharacter) {
+
+                selectedCharacter = null;
+                return;
+
+            }
+
+            // 展開目前卡片
+            selectedCharacter = item;
+
+            wrapper.classList.add("active");
+            detail.hidden = false;
+
+            card.setAttribute("aria-expanded", "true");
+
+            // 立即播放發音
+            speakKorean(item.example);
+
+        });
+
+        wrapper.appendChild(card);
+        wrapper.appendChild(detail);
+
+        list.appendChild(wrapper);
+
+    });
 
 }
 
