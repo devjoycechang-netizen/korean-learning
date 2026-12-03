@@ -1,0 +1,63 @@
+
+[
+    {
+        "category": "greeting",
+        "categoryName": "問候用語",
+        "items": [
+            { "word": "안녕하세요", "roman": "annyeonghaseyo", "meaning": "你好", "description": "韓國最常見的正式問候語。" },
+            { "word": "안녕", "roman": "annyeong", "meaning": "嗨、再見", "description": "用於朋友或熟人之間的非正式問候。" },
+            { "word": "감사합니다", "roman": "gamsahamnida", "meaning": "謝謝", "description": "正式且有禮貌的感謝用語。" },
+            { "word": "고마워요", "roman": "gomawoyo", "meaning": "謝謝你", "description": "較親切的禮貌感謝用語。" },
+            { "word": "죄송합니다", "roman": "joesonghamnida", "meaning": "對不起", "description": "正式的道歉用語。" },
+            { "word": "괜찮아요", "roman": "gwaenchanayo", "meaning": "沒關係、沒問題", "description": "可用來表示沒關係或狀況良好。" }
+        ]
+    },
+    {
+        "category": "food",
+        "categoryName": "食物飲料",
+        "items": [
+            { "word": "물", "roman": "mul", "meaning": "水", "description": "日常生活中常用的飲用水。" },
+            { "word": "밥", "roman": "bap", "meaning": "飯、米飯", "description": "也可以泛指一餐或吃飯。" },
+            { "word": "김치", "roman": "gimchi", "meaning": "泡菜", "description": "韓國常見的發酵蔬菜料理。" },
+            { "word": "고기", "roman": "gogi", "meaning": "肉", "description": "泛指肉類食物。" },
+            { "word": "커피", "roman": "keopi", "meaning": "咖啡", "description": "韓文外來語，指咖啡。" },
+            { "word": "우유", "roman": "uyu", "meaning": "牛奶", "description": "日常飲品之一。" }
+        ]
+    },
+    {
+        "category": "travel",
+        "categoryName": "旅遊交通",
+        "items": [
+            { "word": "공항", "roman": "gonghang", "meaning": "機場", "description": "搭乘飛機時前往的場所。" },
+            { "word": "호텔", "roman": "hotel", "meaning": "飯店", "description": "旅行時住宿的地方。" },
+            { "word": "택시", "roman": "taeksi", "meaning": "計程車", "description": "韓文外來語，指計程車。" },
+            { "word": "지하철", "roman": "jihacheol", "meaning": "地鐵", "description": "城市常見的大眾交通工具。" },
+            { "word": "화장실", "roman": "hwajangsil", "meaning": "洗手間", "description": "詢問廁所位置時會用到。" },
+            { "word": "역", "roman": "yeok", "meaning": "車站", "description": "可指地鐵站或火車站。" }
+        ]
+    },
+    {
+        "category": "daily",
+        "categoryName": "日常生活",
+        "items": [
+            { "word": "사람", "roman": "saram", "meaning": "人", "description": "指人或某個人。" },
+            { "word": "친구", "roman": "chingu", "meaning": "朋友", "description": "指朋友。" },
+            { "word": "학교", "roman": "hakgyo", "meaning": "學校", "description": "學生上課學習的地方。" },
+            { "word": "집", "roman": "jip", "meaning": "家、房子", "description": "可以指自己的家或住宅。" },
+            { "word": "책", "roman": "chaek", "meaning": "書", "description": "閱讀用的書籍。" },
+            { "word": "오늘", "roman": "oneul", "meaning": "今天", "description": "指現在所在的這一天。" }
+        ]
+    },
+    {
+        "category": "number",
+        "categoryName": "數字時間",
+        "items": [
+            { "word": "하나", "roman": "hana", "meaning": "一", "description": "韓國固有數詞，用於計數。" },
+            { "word": "둘", "roman": "dul", "meaning": "二", "description": "韓國固有數詞，用於計數。" },
+            { "word": "셋", "roman": "set", "meaning": "三", "description": "韓國固有數詞，用於計數。" },
+            { "word": "넷", "roman": "net", "meaning": "四", "description": "韓國固有數詞，用於計數。" },
+            { "word": "다섯", "roman": "daseot", "meaning": "五", "description": "韓國固有數詞，用於計數。" },
+            { "word": "시간", "roman": "sigan", "meaning": "時間、小時", "description": "可用來表示時間或小時。" }
+        ]
+    }
+]

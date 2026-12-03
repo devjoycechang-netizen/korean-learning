@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文法練習 - 韓文學習</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🇰🇷 韓文學習</h1>        
+    </header>
+
+    <nav class="navbar">
+            <a href="index.html">首頁</a>
+            <a href="alphabet.html">韓文字母</a>
+            <a href="pronunciation.html">發音練習</a>
+            <a href="vocabulary.html">單字學習</a>
+            <a href="vocabulary-practice.html">單字測驗</a>
+            <a href="grammar.html">文法學習</a>
+            <a href="grammar-practice.html" class="active">文法練習</a>
+            <a href="conversation.html">日常會話</a>
+            <a href="quiz.html">綜合測驗</a>
+        </nav>
+
+    <main class="grammar-practice-page">
+
+        <section class="grammar-practice-intro">
+            <h2>✏️ 韓文文法練習</h2>
+            <p>透過選擇題，熟悉韓文文法的接續方式與使用情境。</p>
+        </section>
+
+        <section id="grammarQuizStart" class="grammar-quiz-start">
+            <div class="grammar-quiz-icon">📝</div>
+            <h2>準備好測試你的文法能力了嗎？</h2>
+            <p>每次測驗共 10 題，每題有 4 個選項。</p>
+            <p>答題後會立即顯示正確答案與文法解析。</p>
+            <button id="grammarStartButton" disabled>載入題目中...</button>
+        </section>
+
+        <section id="grammarQuizContainer" class="grammar-quiz-container" hidden>
+
+            <div class="grammar-quiz-top">
+                <span id="grammarQuestionNumber">第 1 / 10 題</span>
+                <span id="grammarCorrectCount">答對 0 題</span>
+            </div>
+
+            <div class="grammar-progress">
+                <div id="grammarProgressBar"></div>
+            </div>
+
+            <div class="grammar-question-card">
+                <span id="grammarQuestionCategory" class="grammar-category"></span>
+
+                <h2 id="grammarQuestion"></h2>
+
+                <p id="grammarQuestionHint"></p>
+
+                <div id="grammarOptions" class="grammar-options"></div>
+
+                <div id="grammarFeedback" class="grammar-feedback" hidden></div>
+
+                <button id="grammarNextButton" hidden>
+                    下一題 →
+                </button>
+            </div>
+
+        </section>
+
+        <section id="grammarQuizResult" class="grammar-quiz-result" hidden>
+            <div class="grammar-result-icon">🎉</div>
+            <h2>文法測驗完成！</h2>
+
+            <div class="grammar-result-score">
+                <strong id="grammarFinalScore">0 / 10</strong>
+                <span>答對題數</span>
+            </div>
+
+            <div class="grammar-result-rate">
+                正確率：<strong id="grammarAccuracy">0%</strong>
+            </div>
+
+            <p id="grammarResultMessage"></p>
+
+            <button id="grammarRetryButton">
+                再測驗一次
+            </button>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>韓文學習網站</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/grammar-practice.js"></script>
+</body>
+</html>

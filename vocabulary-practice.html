@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>單字測驗 - 韓語學習</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🇰🇷 韓語學習</h1>        
+    </header>
+
+    <nav class="navbar">
+            <a href="index.html">首頁</a>
+            <a href="alphabet.html">韓文字母</a>
+            <a href="pronunciation.html">發音練習</a>
+            <a href="vocabulary.html">單字學習</a>
+            <a href="vocabulary-practice.html" class="active">單字測驗</a>
+            <a href="grammar.html">文法學習</a>
+            <a href="grammar-practice.html">文法練習</a>
+            <a href="conversation.html">日常會話</a>
+            <a href="quiz.html">綜合測驗</a>
+        </nav>
+
+    <main class="container">
+
+        <section class="page-intro">
+            <h2>📝 韓文單字測驗</h2>
+            <p>透過選擇題，確認自己對韓文單字的熟悉程度。</p>
+        </section>
+
+        <section class="vocabulary-quiz-section">
+
+            <div class="quiz-start" id="quizStart">
+                <h3>準備開始測驗了嗎？</h3>
+                <p>每次測驗共 10 題，從已學習的單字中隨機抽取。</p>
+                <button class="primary-btn" id="startQuiz">
+                    開始測驗
+                </button>
+            </div>
+
+            <div class="quiz-container" id="quizContainer" hidden>
+
+                <div class="quiz-progress">
+                    <span id="questionNumber">第 1 / 10 題</span>
+                    <span id="quizScore">目前答對：0 題</span>
+                </div>
+
+                <div class="quiz-progress-bar">
+                    <div id="quizProgressFill"></div>
+                </div>
+
+                <div class="quiz-question">
+                    <p>請選出下列韓文的正確中文意思：</p>
+                    <h2 id="questionWord">안녕하세요</h2>
+                    <p id="questionRoman">annyeonghaseyo</p>
+                </div>
+
+                <div class="quiz-options" id="quizOptions"></div>
+
+                <div class="quiz-feedback" id="quizFeedback"></div>
+
+                <button class="primary-btn" id="nextQuestion" hidden>
+                    下一題
+                </button>
+
+            </div>
+
+            <div class="quiz-result" id="quizResult" hidden>
+                <h2>🎉 測驗完成！</h2>
+                <div class="quiz-result-score" id="finalScore">0 / 10</div>
+                <p id="finalMessage"></p>
+                <p id="finalAccuracy"></p>
+                <button class="primary-btn" id="restartQuiz">
+                    再測驗一次
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>韓語學習網站 © 2026</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/vocabulary-practice.js"></script>
+
+</body>
+</html>

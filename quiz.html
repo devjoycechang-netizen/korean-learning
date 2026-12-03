@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>綜合測驗 - 韓文學習</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🇰🇷 韓文學習</h1>        
+    </header>
+
+    <nav class="navbar">
+            <a href="index.html">首頁</a>
+            <a href="alphabet.html">韓文字母</a>
+            <a href="pronunciation.html">發音練習</a>
+            <a href="vocabulary.html">單字學習</a>
+            <a href="vocabulary-practice.html">單字測驗</a>
+            <a href="grammar.html">文法學習</a>
+            <a href="grammar-practice.html">文法練習</a>
+            <a href="conversation.html">日常會話</a>
+            <a href="quiz.html" class="active">綜合測驗</a>
+    </nav>
+
+    <main class="comprehensive-quiz-page">
+
+        <section class="comprehensive-quiz-intro">
+            <h2>🎯 韓文綜合測驗</h2>
+            <p>整合韓文字母、單字、文法與日常會話，檢驗你的學習成果！</p>
+        </section>
+
+        <section id="quizSetup" class="comprehensive-quiz-setup">
+
+            <h3>選擇測驗範圍</h3>
+
+            <div class="quiz-category-options">
+                <label>
+                    <input type="checkbox" name="quizCategory" value="alphabet" checked>
+                    <span>🔤 韓文字母</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" name="quizCategory" value="vocabulary" checked>
+                    <span>📖 單字</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" name="quizCategory" value="grammar" checked>
+                    <span>📝 文法</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" name="quizCategory" value="conversation" checked>
+                    <span>💬 日常會話</span>
+                </label>
+            </div>
+
+            <div class="quiz-question-setting">
+                <label for="questionCount">測驗題數</label>
+                <select id="questionCount">
+                    <option value="10">10 題</option>
+                    <option value="15">15 題</option>
+                    <option value="20">20 題</option>
+                    <option value="30">30 題</option>
+                </select>
+            </div>
+
+            <button id="startQuizButton" class="comprehensive-start-button">
+                開始綜合測驗
+            </button>
+
+        </section>
+
+        <section id="quizContainer" class="comprehensive-quiz-container" hidden>
+
+            <div class="comprehensive-quiz-status">
+                <span id="quizProgressText">第 1 / 10 題</span>
+                <span id="quizScoreText">答對 0 題</span>
+            </div>
+
+            <div class="comprehensive-progress">
+                <div id="quizProgressBar"></div>
+            </div>
+
+            <span id="quizCategoryLabel" class="comprehensive-category-label"></span>
+
+            <div class="comprehensive-question-card">
+                <h2 id="quizQuestion"></h2>
+                <p id="quizQuestionDescription"></p>
+            </div>
+
+            <div id="quizOptions" class="comprehensive-options"></div>
+
+            <div id="quizFeedback" class="comprehensive-feedback" hidden></div>
+
+            <button id="nextQuizButton" class="comprehensive-next-button" hidden>
+                下一題
+            </button>
+
+        </section>
+
+        <section id="quizResult" class="comprehensive-quiz-result" hidden>
+
+            <h2>🎉 測驗完成！</h2>
+
+            <div class="comprehensive-result-score">
+                <span id="finalScore">0</span>
+                <small>分</small>
+            </div>
+
+            <p id="finalCorrectCount"></p>
+            <p id="finalAccuracy"></p>
+            <p id="finalComment"></p>
+
+            <div id="categoryResult" class="category-result"></div>
+
+            <button id="retryQuizButton" class="comprehensive-start-button">
+                再測驗一次
+            </button>
+
+            <button id="backSetupButton" class="comprehensive-back-button">
+                返回測驗設定
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>韓文學習網站</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/quiz.js"></script>
+
+</body>
+</html>

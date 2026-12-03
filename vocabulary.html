@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>單字學習 - 韓語學習</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🇰🇷 韓語學習</h1>
+    </header>
+    
+    <nav class="navbar">
+            <a href="index.html">首頁</a>
+            <a href="alphabet.html">韓文字母</a>
+            <a href="pronunciation.html">發音練習</a>
+            <a href="vocabulary.html" class="active">單字學習</a>
+            <a href="vocabulary-practice.html">單字測驗</a>
+            <a href="grammar.html">文法學習</a>
+            <a href="grammar-practice.html">文法練習</a>
+            <a href="conversation.html">日常會話</a>
+            <a href="quiz.html">綜合測驗</a>
+        </nav>
+
+    <main class="container">
+
+        <section class="page-intro">
+            <h2>📖 韓文單字學習</h2>
+            <p>依照不同生活情境學習韓文單字。</p>
+        </section>
+
+        <section class="vocabulary-section">
+
+            <div class="vocabulary-summary">
+                目前單字數量：<strong id="vocabularyCount">0</strong> 個
+            </div>
+
+            <div class="vocabulary-search">
+                <input
+                    type="text"
+                    id="vocabularySearch"
+                    placeholder="搜尋韓文、羅馬拼音或中文意思..."
+                >
+            </div>
+
+            <div class="vocabulary-tabs" id="vocabularyTabs"></div>
+
+            <div class="vocabulary-grid" id="vocabularyList"></div>
+
+            <div class="vocabulary-detail" id="vocabularyDetail">
+                <div class="vocabulary-detail-word">안녕하세요</div>
+                <h3>請選擇一個單字</h3>
+                <p>點擊上方單字卡片，即可查看詳細資訊。</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>韓語學習網站 © 2026</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/vocabulary.js"></script>
+
+</body>
+</html>

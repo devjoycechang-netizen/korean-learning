@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日常會話 - 韓文學習</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🇰🇷 韓文學習</h1>        
+    </header>
+
+    <nav class="navbar">
+            <a href="index.html">首頁</a>
+            <a href="alphabet.html">韓文字母</a>
+            <a href="pronunciation.html">發音練習</a>
+            <a href="vocabulary.html">單字學習</a>
+            <a href="vocabulary-practice.html">單字測驗</a>
+            <a href="grammar.html">文法學習</a>
+            <a href="grammar-practice.html">文法練習</a>
+            <a href="conversation.html" class="active">日常會話</a>
+            <a href="quiz.html">綜合測驗</a>
+        </nav>
+
+    <main class="conversation-page">
+
+        <section class="conversation-intro">
+            <h2>💬 日常韓文會話</h2>
+            <p>透過生活情境，學習實用韓文對話。</p>
+            <div class="conversation-count">
+                目前收錄 <strong id="conversationCount">0</strong> 組對話
+            </div>
+        </section>
+
+        <section class="conversation-tools">
+            <input
+                type="text"
+                id="conversationSearch"
+                placeholder="搜尋情境、韓文或中文..."
+            >
+
+            <div id="conversationTabs" class="conversation-tabs">
+                <button class="active" data-category="all">全部</button>
+                <button data-category="greeting">問候</button>
+                <button data-category="restaurant">餐廳</button>
+                <button data-category="shopping">購物</button>
+                <button data-category="travel">旅遊</button>
+                <button data-category="hotel">住宿</button>
+                <button data-category="daily">日常生活</button>
+                <button data-category="emergency">緊急情況</button>
+                <button data-category="transport">交通</button>
+            </div>
+        </section>
+
+        <section id="conversationList" class="conversation-list"></section>
+
+        <section id="conversationDetail" class="conversation-detail" hidden>
+            <button id="closeConversationDetail" class="conversation-close">
+                ✕ 返回列表
+            </button>
+
+            <div id="conversationDetailContent"></div>
+        </section>
+
+        <p id="conversationEmpty" class="conversation-empty" hidden>
+            找不到符合條件的會話內容。
+        </p>
+
+    </main>
+
+    <footer class="footer">
+        <p>韓文學習網站</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/conversation.js"></script>
+</body>
+</html>

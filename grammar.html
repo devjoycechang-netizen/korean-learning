@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文法學習 - 韓文學習</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🇰🇷 韓文學習</h1>        
+    </header>
+
+    <nav class="navbar">
+            <a href="index.html">首頁</a>
+            <a href="alphabet.html">韓文字母</a>
+            <a href="pronunciation.html">發音練習</a>
+            <a href="vocabulary.html">單字學習</a>
+            <a href="vocabulary-practice.html">單字測驗</a>
+            <a href="grammar.html" class="active">文法學習</a>
+            <a href="grammar-practice.html">文法練習</a>
+            <a href="conversation.html">日常會話</a>
+            <a href="quiz.html">綜合測驗</a>
+        </nav>
+
+    <main class="grammar-page">
+        <section class="grammar-intro">
+            <h2>📖 韓文文法學習</h2>
+            <p>從基礎句型開始，逐步掌握韓文文法。</p>
+            <div class="grammar-count">
+                目前收錄 <strong id="grammarCount">0</strong> 個文法
+            </div>
+        </section>
+
+        <section class="grammar-tools">
+            <input
+                type="text"
+                id="grammarSearch"
+                placeholder="搜尋文法、中文意思或關鍵字..."
+            >
+
+            <div id="grammarTabs" class="grammar-tabs">
+                <button class="active" data-category="all">全部</button>
+                <button data-category="basic">基礎句型</button>
+                <button data-category="particle">助詞</button>
+                <button data-category="verb">動詞與形容詞</button>
+                <button data-category="tense">時態</button>
+                <button data-category="honorific">敬語</button>
+            </div>
+        </section>
+
+        <section id="grammarList" class="grammar-list"></section>
+
+        <section id="grammarDetail" class="grammar-detail" hidden>
+            <button id="closeGrammarDetail" class="grammar-close">
+                ✕ 關閉詳細內容
+            </button>
+            <div id="grammarDetailContent"></div>
+        </section>
+
+        <p id="grammarEmpty" class="grammar-empty" hidden>
+            找不到符合條件的文法。
+        </p>
+    </main>
+
+    <footer class="footer">
+        <p>韓文學習網站</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/grammar.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+
+[
+  {
+    "category": "基本子音",
+    "items": [
+      {"char":"ㄱ","name":"기역","roman":"g / k","sound":"g","description":"類似不送氣的 k，位於部分音節開頭時接近 g。","example":"가","exampleRoman":"ga","exampleMeaning":"家（音節示例）"},
+      {"char":"ㄴ","name":"니은","roman":"n","sound":"n","description":"接近中文的 n。","example":"나","exampleRoman":"na","exampleMeaning":"我（나）"},
+      {"char":"ㄷ","name":"디귿","roman":"d / t","sound":"d","description":"類似不送氣的 t，部分位置接近 d。","example":"다","exampleRoman":"da","exampleMeaning":"多（音節示例）"},
+      {"char":"ㄹ","name":"리을","roman":"r / l","sound":"r","description":"介於 r 和 l 之間，依位置而變化。","example":"라","exampleRoman":"ra","exampleMeaning":"音節示例"},
+      {"char":"ㅁ","name":"미음","roman":"m","sound":"m","description":"接近中文的 m。","example":"마","exampleRoman":"ma","exampleMeaning":"音節示例"},
+      {"char":"ㅂ","name":"비읍","roman":"b / p","sound":"b","description":"類似不送氣的 p，部分位置接近 b。","example":"바","exampleRoman":"ba","exampleMeaning":"音節示例"},
+      {"char":"ㅅ","name":"시옷","roman":"s","sound":"s","description":"接近 s，遇到 i 類母音時會有接近 sh 的音色。","example":"사","exampleRoman":"sa","exampleMeaning":"音節示例"},
+      {"char":"ㅇ","name":"이응","roman":"ng / silent","sound":"silent","description":"在音節開頭不發音，在收音位置發 ng。","example":"아","exampleRoman":"a","exampleMeaning":"音節示例"},
+      {"char":"ㅈ","name":"지읒","roman":"j","sound":"j","description":"接近不送氣的 j 音。","example":"자","exampleRoman":"ja","exampleMeaning":"音節示例"},
+      {"char":"ㅊ","name":"치읓","roman":"ch","sound":"ch","description":"送氣的 ch 音。","example":"차","exampleRoman":"cha","exampleMeaning":"茶"},
+      {"char":"ㅋ","name":"키읔","roman":"k","sound":"k","description":"送氣的 k 音。","example":"카","exampleRoman":"ka","exampleMeaning":"音節示例"},
+      {"char":"ㅌ","name":"티읕","roman":"t","sound":"t","description":"送氣的 t 音。","example":"타","exampleRoman":"ta","exampleMeaning":"音節示例"},
+      {"char":"ㅍ","name":"피읖","roman":"p","sound":"p","description":"送氣的 p 音。","example":"파","exampleRoman":"pa","exampleMeaning":"蔥（파）"},
+      {"char":"ㅎ","name":"히읗","roman":"h","sound":"h","description":"接近 h 的氣音。","example":"하","exampleRoman":"ha","exampleMeaning":"音節示例"}
+    ]
+  },
+  {
+    "category": "雙子音",
+    "items": [
+      {"char":"ㄲ","name":"쌍기역","roman":"kk","sound":"kk","description":"緊音，發音時喉部及口腔肌肉較緊，不是單純加長 k。","example":"까","exampleRoman":"kka","exampleMeaning":"音節示例"},
+      {"char":"ㄸ","name":"쌍디귿","roman":"tt","sound":"tt","description":"緊音，發音緊實。","example":"따","exampleRoman":"tta","exampleMeaning":"音節示例"},
+      {"char":"ㅃ","name":"쌍비읍","roman":"pp","sound":"pp","description":"緊音，發音緊實。","example":"빠","exampleRoman":"ppa","exampleMeaning":"音節示例"},
+      {"char":"ㅆ","name":"쌍시옷","roman":"ss","sound":"ss","description":"緊音 s。","example":"싸","exampleRoman":"ssa","exampleMeaning":"音節示例"},
+      {"char":"ㅉ","name":"쌍지읒","roman":"jj","sound":"jj","description":"緊音 j。","example":"짜","exampleRoman":"jja","exampleMeaning":"音節示例"}
+    ]
+  },
+  {
+    "category": "基本母音",
+    "items": [
+      {"char":"ㅏ","name":"아","roman":"a","sound":"a","description":"類似中文的啊。","example":"아","exampleRoman":"a","exampleMeaning":"音節示例"},
+      {"char":"ㅑ","name":"야","roman":"ya","sound":"ya","description":"類似 ya。","example":"야","exampleRoman":"ya","exampleMeaning":"呀（야）"},
+      {"char":"ㅓ","name":"어","roman":"eo","sound":"eo","description":"嘴巴自然張開，舌位較低的母音。","example":"어","exampleRoman":"eo","exampleMeaning":"音節示例"},
+      {"char":"ㅕ","name":"여","roman":"yeo","sound":"yeo","description":"ㅓ前面加上 y 的滑音。","example":"여","exampleRoman":"yeo","exampleMeaning":"音節示例"},
+      {"char":"ㅗ","name":"오","roman":"o","sound":"o","description":"嘴唇稍微圓起。","example":"오","exampleRoman":"o","exampleMeaning":"音節示例"},
+      {"char":"ㅛ","name":"요","roman":"yo","sound":"yo","description":"ㅗ前面加上 y 的滑音。","example":"요","exampleRoman":"yo","exampleMeaning":"音節示例"},
+      {"char":"ㅜ","name":"우","roman":"u","sound":"u","description":"類似中文的ㄨ。","example":"우","exampleRoman":"u","exampleMeaning":"音節示例"},
+      {"char":"ㅠ","name":"유","roman":"yu","sound":"yu","description":"ㅜ前面加上 y 的滑音。","example":"유","exampleRoman":"yu","exampleMeaning":"音節示例"},
+      {"char":"ㅡ","name":"으","roman":"eu","sound":"eu","description":"嘴唇放鬆、不圓唇，舌頭位置較後。","example":"으","exampleRoman":"eu","exampleMeaning":"音節示例"},
+      {"char":"ㅣ","name":"이","roman":"i","sound":"i","description":"類似中文的ㄧ。","example":"이","exampleRoman":"i","exampleMeaning":"音節示例"}
+    ]
+  },
+  {
+    "category": "複合母音",
+    "items": [
+      {"char":"ㅐ","name":"애","roman":"ae","sound":"ae","description":"現代韓語中通常與ㅔ發音相近。","example":"애","exampleRoman":"ae","exampleMeaning":"音節示例"},
+      {"char":"ㅒ","name":"얘","roman":"yae","sound":"yae","description":"ㅐ前面加上 y 的滑音。","example":"얘","exampleRoman":"yae","exampleMeaning":"音節示例"},
+      {"char":"ㅔ","name":"에","roman":"e","sound":"e","description":"現代韓語中通常與ㅐ發音相近。","example":"에","exampleRoman":"e","exampleMeaning":"音節示例"},
+      {"char":"ㅖ","name":"예","roman":"ye","sound":"ye","description":"ㅔ前面加上 y 的滑音。","example":"예","exampleRoman":"ye","exampleMeaning":"音節示例"},
+      {"char":"ㅘ","name":"와","roman":"wa","sound":"wa","description":"ㅗ與ㅏ組合。","example":"와","exampleRoman":"wa","exampleMeaning":"音節示例"},
+      {"char":"ㅙ","name":"왜","roman":"wae","sound":"wae","description":"ㅗ與ㅐ組合。","example":"왜","exampleRoman":"wae","exampleMeaning":"為什麼（왜）"},
+      {"char":"ㅚ","name":"외","roman":"oe","sound":"oe","description":"ㅗ與ㅣ組合，現代韓語常接近 we。","example":"외","exampleRoman":"oe","exampleMeaning":"音節示例"},
+      {"char":"ㅝ","name":"워","roman":"wo","sound":"wo","description":"ㅜ與ㅓ組合。","example":"워","exampleRoman":"wo","exampleMeaning":"音節示例"},
+      {"char":"ㅞ","name":"웨","roman":"we","sound":"we","description":"ㅜ與ㅔ組合。","example":"웨","exampleRoman":"we","exampleMeaning":"音節示例"},
+      {"char":"ㅟ","name":"위","roman":"wi","sound":"wi","description":"ㅜ與ㅣ組合。","example":"위","exampleRoman":"wi","exampleMeaning":"上方（위）"},
+      {"char":"ㅢ","name":"의","roman":"ui","sound":"ui","description":"ㅣ與ㅡ組合，實際發音依位置可能變化。","example":"의","exampleRoman":"ui","exampleMeaning":"音節示例"}
+    ]
+  }
+]

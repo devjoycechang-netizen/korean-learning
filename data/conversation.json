@@ -1,0 +1,795 @@
+
+[
+  {
+    "id": 1,
+    "category": "greeting",
+    "title": "初次見面",
+    "description": "第一次遇見韓國朋友時，介紹自己並互相認識。",
+    "expressions": ["처음 뵙겠습니다", "잘 부탁드립니다"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "안녕하세요. 처음 뵙겠습니다.",
+        "roman": "Annyeonghaseyo. Cheoeum boepgetseumnida.",
+        "meaning": "你好，初次見面。"
+      },
+      {
+        "speaker": "B",
+        "korean": "안녕하세요. 저는 민수예요.",
+        "roman": "Annyeonghaseyo. Jeoneun Minsu-yeyo.",
+        "meaning": "你好，我叫敏秀。"
+      },
+      {
+        "speaker": "A",
+        "korean": "저는 대만에서 왔어요.",
+        "roman": "Jeoneun Daemaneseo wasseoyo.",
+        "meaning": "我來自台灣。"
+      },
+      {
+        "speaker": "B",
+        "korean": "반갑습니다. 잘 부탁드립니다.",
+        "roman": "Bangapseumnida. Jal butakdeurimnida.",
+        "meaning": "很高興認識你，請多多指教。"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "greeting",
+    "title": "日常問候",
+    "description": "與朋友或熟人見面時，詢問近況。",
+    "expressions": ["잘 지냈어요?", "오랜만이에요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "안녕하세요! 잘 지냈어요?",
+        "roman": "Annyeonghaseyo! Jal jinaesseoyo?",
+        "meaning": "你好！最近過得好嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 잘 지냈어요. 고마워요.",
+        "roman": "Ne, jal jinaesseoyo. Gomawoyo.",
+        "meaning": "嗯，過得很好，謝謝。"
+      },
+      {
+        "speaker": "A",
+        "korean": "정말 오랜만이에요.",
+        "roman": "Jeongmal oraenman-ieyo.",
+        "meaning": "真的好久不見。"
+      },
+      {
+        "speaker": "B",
+        "korean": "그러게요. 만나서 반가워요.",
+        "roman": "Geureogeyo. Mannaseo bangawoyo.",
+        "meaning": "真的呢，很高興見到你。"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "greeting",
+    "title": "道別與再見",
+    "description": "離開朋友或結束對話時使用的表達。",
+    "expressions": ["안녕히 가세요", "다음에 봐요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "오늘 정말 즐거웠어요.",
+        "roman": "Oneul jeongmal jeulgeowosseoyo.",
+        "meaning": "今天真的很愉快。"
+      },
+      {
+        "speaker": "B",
+        "korean": "저도 즐거웠어요.",
+        "roman": "Jeodo jeulgeowosseoyo.",
+        "meaning": "我也很愉快。"
+      },
+      {
+        "speaker": "A",
+        "korean": "그럼 다음에 또 만나요.",
+        "roman": "Geureom daeume tto mannayo.",
+        "meaning": "那下次再見。"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 안녕히 가세요.",
+        "roman": "Ne, annyeonghi gaseyo.",
+        "meaning": "好的，再見。"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "restaurant",
+    "title": "餐廳點餐",
+    "description": "在韓國餐廳入座後，向店員點餐。",
+    "expressions": ["메뉴판 주세요", "이거 주세요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "어서 오세요. 몇 분이세요?",
+        "roman": "Eoseo oseyo. Myeot bun-iseyo?",
+        "meaning": "歡迎光臨，請問幾位？"
+      },
+      {
+        "speaker": "B",
+        "korean": "두 명이에요.",
+        "roman": "Du myeong-ieyo.",
+        "meaning": "兩位。"
+      },
+      {
+        "speaker": "A",
+        "korean": "메뉴판 여기 있어요.",
+        "roman": "Menyupan yeogi isseoyo.",
+        "meaning": "菜單在這裡。"
+      },
+      {
+        "speaker": "B",
+        "korean": "비빔밥 하나하고 김치찌개 하나 주세요.",
+        "roman": "Bibimbap hanahago gimchijjigae hana juseyo.",
+        "meaning": "請給我一份拌飯和一份泡菜鍋。"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "category": "restaurant",
+    "title": "詢問推薦餐點",
+    "description": "不知道要點什麼時，詢問店員推薦的料理。",
+    "expressions": ["추천해 주세요", "뭐가 맛있어요?"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "어서 오세요. 주문하시겠어요?",
+        "roman": "Eoseo oseyo. Jumunhasigesseoyo?",
+        "meaning": "歡迎光臨，請問要點餐了嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "뭐가 맛있어요?",
+        "roman": "Mwoga masisseoyo?",
+        "meaning": "什麼比較好吃？"
+      },
+      {
+        "speaker": "A",
+        "korean": "불고기가 정말 맛있어요.",
+        "roman": "Bulgogiga jeongmal masisseoyo.",
+        "meaning": "烤肉真的很好吃。"
+      },
+      {
+        "speaker": "B",
+        "korean": "그럼 불고기 주세요.",
+        "roman": "Geureom bulgogi juseyo.",
+        "meaning": "那請給我烤肉。"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "category": "restaurant",
+    "title": "結帳付款",
+    "description": "用餐結束後，詢問金額並使用信用卡付款。",
+    "expressions": ["계산해 주세요", "카드로 할게요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "계산해 주세요.",
+        "roman": "Gyesanhae juseyo.",
+        "meaning": "請幫我結帳。"
+      },
+      {
+        "speaker": "B",
+        "korean": "모두 삼만 원입니다.",
+        "roman": "Modu samman won-imnida.",
+        "meaning": "總共三萬韓元。"
+      },
+      {
+        "speaker": "A",
+        "korean": "카드로 할게요.",
+        "roman": "Kadeuro halgeyo.",
+        "meaning": "我要用信用卡付款。"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 여기 서명해 주세요.",
+        "roman": "Ne, yeogi seomyeonghae juseyo.",
+        "meaning": "好的，請在這裡簽名。"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "category": "shopping",
+    "title": "詢問商品價格",
+    "description": "在商店購物時，詢問商品價格。",
+    "expressions": ["얼마예요?", "조금 비싸요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "이거 얼마예요?",
+        "roman": "Igeo eolmayeyo?",
+        "meaning": "這個多少錢？"
+      },
+      {
+        "speaker": "B",
+        "korean": "이만 원이에요.",
+        "roman": "Iman won-ieyo.",
+        "meaning": "兩萬韓元。"
+      },
+      {
+        "speaker": "A",
+        "korean": "조금 비싸네요.",
+        "roman": "Jogeum bissaneyo.",
+        "meaning": "有點貴呢。"
+      },
+      {
+        "speaker": "B",
+        "korean": "할인해 드릴게요.",
+        "roman": "Harinhae deurilgeyo.",
+        "meaning": "我幫您打折。"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "category": "shopping",
+    "title": "詢問尺寸與試穿",
+    "description": "購買衣服時詢問尺寸，並請店員協助。",
+    "expressions": ["입어 봐도 돼요?", "다른 사이즈 있어요?"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "이 옷 입어 봐도 돼요?",
+        "roman": "I ot ibeobwado dwaeyo?",
+        "meaning": "這件衣服可以試穿嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 입어 보세요.",
+        "roman": "Ne, ibeobo-seyo.",
+        "meaning": "可以，請試穿。"
+      },
+      {
+        "speaker": "A",
+        "korean": "다른 사이즈도 있어요?",
+        "roman": "Dareun saijeudo isseoyo?",
+        "meaning": "還有其他尺寸嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 큰 사이즈도 있어요.",
+        "roman": "Ne, keun saijeudo isseoyo.",
+        "meaning": "有，也有大尺寸。"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "category": "shopping",
+    "title": "詢問是否有庫存",
+    "description": "詢問商品是否還有其他顏色或庫存。",
+    "expressions": ["재고 있어요?", "다른 색깔 있어요?"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "이 가방 검은색 있어요?",
+        "roman": "I gabang geomeunsaek isseoyo?",
+        "meaning": "這個包包有黑色嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "죄송하지만 검은색은 없어요.",
+        "roman": "Joesonghajiman geomeunsaeg-eun eopseoyo.",
+        "meaning": "不好意思，黑色沒有了。"
+      },
+      {
+        "speaker": "A",
+        "korean": "그럼 갈색은 있어요?",
+        "roman": "Geureom galsaeg-eun isseoyo?",
+        "meaning": "那有咖啡色嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 갈색은 있어요.",
+        "roman": "Ne, galsaeg-eun isseoyo.",
+        "meaning": "有，咖啡色有貨。"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "category": "travel",
+    "title": "詢問交通方式",
+    "description": "詢問如何前往指定地點。",
+    "expressions": ["어떻게 가요?", "지하철을 타세요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "명동에 어떻게 가요?",
+        "roman": "Myeongdonge eotteoke gayo?",
+        "meaning": "明洞怎麼去？"
+      },
+      {
+        "speaker": "B",
+        "korean": "지하철을 타세요.",
+        "roman": "Jihacheoreul taseyo.",
+        "meaning": "請搭乘地鐵。"
+      },
+      {
+        "speaker": "A",
+        "korean": "몇 호선을 타야 해요?",
+        "roman": "Myeot hoseoneul taya haeyo?",
+        "meaning": "要搭幾號線？"
+      },
+      {
+        "speaker": "B",
+        "korean": "2호선을 타면 돼요.",
+        "roman": "I hoseoneul tamyeon dwaeyo.",
+        "meaning": "搭二號線就可以了。"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "category": "travel",
+    "title": "搭乘計程車",
+    "description": "搭乘計程車時告訴司機目的地。",
+    "expressions": ["여기로 가 주세요", "여기서 내려 주세요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "기사님, 홍대까지 가 주세요.",
+        "roman": "Gisanim, Hongdaekkaji ga juseyo.",
+        "meaning": "司機先生，請載我到弘大。"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 알겠습니다.",
+        "roman": "Ne, algesseumnida.",
+        "meaning": "好的，知道了。"
+      },
+      {
+        "speaker": "A",
+        "korean": "여기서 내려 주세요.",
+        "roman": "Yeogiseo naeryeo juseyo.",
+        "meaning": "請讓我在這裡下車。"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 조심히 가세요.",
+        "roman": "Ne, josimhi gaseyo.",
+        "meaning": "好的，請小心。"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "category": "travel",
+    "title": "詢問方向",
+    "description": "在路上詢問目的地的方向。",
+    "expressions": ["어디에 있어요?", "오른쪽으로 가세요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "화장실이 어디에 있어요?",
+        "roman": "Hwajangsiri eodie isseoyo?",
+        "meaning": "洗手間在哪裡？"
+      },
+      {
+        "speaker": "B",
+        "korean": "저쪽으로 가세요.",
+        "roman": "Jeojjogeuro gaseyo.",
+        "meaning": "請往那個方向走。"
+      },
+      {
+        "speaker": "A",
+        "korean": "오른쪽이에요?",
+        "roman": "Oreunjjog-ieyo?",
+        "meaning": "是在右邊嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 오른쪽에 있어요.",
+        "roman": "Ne, oreunjjoge isseoyo.",
+        "meaning": "對，在右邊。"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "category": "hotel",
+    "title": "飯店辦理入住",
+    "description": "抵達飯店後，向櫃檯辦理入住手續。",
+    "expressions": ["예약했어요", "체크인하고 싶어요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "안녕하세요. 체크인하고 싶어요.",
+        "roman": "Annyeonghaseyo. Chekeuinhago sipeoyo.",
+        "meaning": "你好，我想辦理入住。"
+      },
+      {
+        "speaker": "B",
+        "korean": "예약하셨어요?",
+        "roman": "Yeyakhasyeosseoyo?",
+        "meaning": "請問有預約嗎？"
+      },
+      {
+        "speaker": "A",
+        "korean": "네, 예약했어요.",
+        "roman": "Ne, yeyakaesseoyo.",
+        "meaning": "有，我有預約。"
+      },
+      {
+        "speaker": "B",
+        "korean": "여권을 보여 주세요.",
+        "roman": "Yeogwoneul boyeo juseyo.",
+        "meaning": "請出示護照。"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "category": "hotel",
+    "title": "詢問退房時間",
+    "description": "入住後確認飯店退房時間。",
+    "expressions": ["체크아웃은 몇 시예요?", "짐을 맡길 수 있어요?"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "체크아웃은 몇 시예요?",
+        "roman": "Chekeuaut-eun myeot siyeyo?",
+        "meaning": "請問幾點退房？"
+      },
+      {
+        "speaker": "B",
+        "korean": "오전 열한 시까지예요.",
+        "roman": "Ojeon yeolhan sikkajiyeyo.",
+        "meaning": "上午十一點以前。"
+      },
+      {
+        "speaker": "A",
+        "korean": "체크아웃 후에 짐을 맡길 수 있어요?",
+        "roman": "Chekeuaut hue jimeul matgil su isseoyo?",
+        "meaning": "退房後可以寄放行李嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 가능합니다.",
+        "roman": "Ne, ganeunghamnida.",
+        "meaning": "可以。"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "category": "hotel",
+    "title": "反映房間問題",
+    "description": "房間設備有問題時，向飯店櫃檯反映。",
+    "expressions": ["문제가 있어요", "확인해 주세요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "방에 문제가 있어요.",
+        "roman": "Bange munjega isseoyo.",
+        "meaning": "房間有問題。"
+      },
+      {
+        "speaker": "B",
+        "korean": "어떤 문제인가요?",
+        "roman": "Eotteon munje-ingayo?",
+        "meaning": "請問是什麼問題呢？"
+      },
+      {
+        "speaker": "A",
+        "korean": "에어컨이 작동하지 않아요.",
+        "roman": "Eeokeoni jakdonghaji anayo.",
+        "meaning": "冷氣無法運作。"
+      },
+      {
+        "speaker": "B",
+        "korean": "직원을 보내 드리겠습니다.",
+        "roman": "Jigwoneul bonae deurigetseumnida.",
+        "meaning": "我會派工作人員過去。"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "category": "daily",
+    "title": "詢問時間",
+    "description": "與朋友確認現在時間或約定時間。",
+    "expressions": ["지금 몇 시예요?", "몇 시에 만날까요?"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "지금 몇 시예요?",
+        "roman": "Jigeum myeot siyeyo?",
+        "meaning": "現在幾點？"
+      },
+      {
+        "speaker": "B",
+        "korean": "오후 세 시예요.",
+        "roman": "Ohu se siyeyo.",
+        "meaning": "下午三點。"
+      },
+      {
+        "speaker": "A",
+        "korean": "우리 몇 시에 만날까요?",
+        "roman": "Uri myeot sie mannalkkayo?",
+        "meaning": "我們幾點見面？"
+      },
+      {
+        "speaker": "B",
+        "korean": "다섯 시에 만나요.",
+        "roman": "Daseot sie mannayo.",
+        "meaning": "五點見面。"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "category": "daily",
+    "title": "邀請朋友",
+    "description": "邀請朋友一起吃飯或出去玩。",
+    "expressions": ["같이 갈래요?", "좋아요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "주말에 뭐 해요?",
+        "roman": "Jumar-e mwo haeyo?",
+        "meaning": "週末要做什麼？"
+      },
+      {
+        "speaker": "B",
+        "korean": "아직 특별한 계획은 없어요.",
+        "roman": "Ajik teukbyeolhan gyehoeg-eun eopseoyo.",
+        "meaning": "還沒有特別的計畫。"
+      },
+      {
+        "speaker": "A",
+        "korean": "같이 영화 보러 갈래요?",
+        "roman": "Gachi yeonghwa boreo gallaeyo?",
+        "meaning": "要不要一起去看電影？"
+      },
+      {
+        "speaker": "B",
+        "korean": "좋아요. 같이 가요!",
+        "roman": "Joayo. Gachi gayo!",
+        "meaning": "好啊，一起去！"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "category": "daily",
+    "title": "表達喜好",
+    "description": "與朋友分享自己喜歡的事物。",
+    "expressions": ["좋아해요", "제일 좋아해요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "무슨 음식을 좋아해요?",
+        "roman": "Museun eumsigeul joahaeyo?",
+        "meaning": "你喜歡什麼食物？"
+      },
+      {
+        "speaker": "B",
+        "korean": "저는 한국 음식을 좋아해요.",
+        "roman": "Jeoneun Hanguk eumsigeul joahaeyo.",
+        "meaning": "我喜歡韓國料理。"
+      },
+      {
+        "speaker": "A",
+        "korean": "어떤 음식이 제일 좋아요?",
+        "roman": "Eotteon eumsigi jeil joayo?",
+        "meaning": "最喜歡哪種食物？"
+      },
+      {
+        "speaker": "B",
+        "korean": "김치찌개를 제일 좋아해요.",
+        "roman": "Gimchijjigaereul jeil joahaeyo.",
+        "meaning": "我最喜歡泡菜鍋。"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "category": "emergency",
+    "title": "尋求協助",
+    "description": "遇到困難時，向附近的人尋求幫助。",
+    "expressions": ["도와주세요", "도움이 필요해요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "죄송하지만 도와주세요.",
+        "roman": "Joesonghajiman dowajuseyo.",
+        "meaning": "不好意思，請幫幫我。"
+      },
+      {
+        "speaker": "B",
+        "korean": "무슨 일이세요?",
+        "roman": "Museun iriseyo?",
+        "meaning": "怎麼了嗎？"
+      },
+      {
+        "speaker": "A",
+        "korean": "길을 잃었어요.",
+        "roman": "Gireul ireosseoyo.",
+        "meaning": "我迷路了。"
+      },
+      {
+        "speaker": "B",
+        "korean": "어디에 가고 싶으세요?",
+        "roman": "Eodie gago sipeuseyo?",
+        "meaning": "你想去哪裡呢？"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "category": "emergency",
+    "title": "身體不舒服",
+    "description": "身體不舒服時，向他人說明症狀。",
+    "expressions": ["몸이 아파요", "병원에 가고 싶어요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "몸이 너무 아파요.",
+        "roman": "Momi neomu apayo.",
+        "meaning": "我身體很不舒服。"
+      },
+      {
+        "speaker": "B",
+        "korean": "어디가 아프세요?",
+        "roman": "Eodiga apeuseyo?",
+        "meaning": "哪裡不舒服呢？"
+      },
+      {
+        "speaker": "A",
+        "korean": "머리가 아프고 열이 나요.",
+        "roman": "Meoriga apeugo yeori nayo.",
+        "meaning": "我頭痛，而且發燒。"
+      },
+      {
+        "speaker": "B",
+        "korean": "병원에 가 보세요.",
+        "roman": "Byeongwone ga boseyo.",
+        "meaning": "請去醫院看看。"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "category": "emergency",
+    "title": "尋找遺失物品",
+    "description": "東西遺失時，向店員或服務人員詢問。",
+    "expressions": ["잃어버렸어요", "분실물 센터"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "지갑을 잃어버렸어요.",
+        "roman": "Jigabeul ireobeoryeosseoyo.",
+        "meaning": "我把錢包弄丟了。"
+      },
+      {
+        "speaker": "B",
+        "korean": "언제 잃어버리셨어요?",
+        "roman": "Eonje ireobeorisyeosseoyo?",
+        "meaning": "請問什麼時候遺失的？"
+      },
+      {
+        "speaker": "A",
+        "korean": "한 시간 전에 잃어버렸어요.",
+        "roman": "Han sigan jeone ireobeoryeosseoyo.",
+        "meaning": "一個小時前遺失的。"
+      },
+      {
+        "speaker": "B",
+        "korean": "분실물 센터에 확인해 보세요.",
+        "roman": "Bunsilmul senteoe hwaginhae boseyo.",
+        "meaning": "請到失物招領中心確認看看。"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "category": "transport",
+    "title": "購買地鐵票",
+    "description": "在地鐵站購買車票或詢問交通卡。",
+    "expressions": ["교통카드 있어요?", "충전해 주세요"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "교통카드 있어요?",
+        "roman": "Gyotongkadeu isseoyo?",
+        "meaning": "有交通卡嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 여기 있어요.",
+        "roman": "Ne, yeogi isseoyo.",
+        "meaning": "有，在這裡。"
+      },
+      {
+        "speaker": "A",
+        "korean": "삼만 원 충전해 주세요.",
+        "roman": "Samman won chungjeonhae juseyo.",
+        "meaning": "請幫我儲值三萬韓元。"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 충전해 드릴게요.",
+        "roman": "Ne, chungjeonhae deurilgeyo.",
+        "meaning": "好的，我幫您儲值。"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "category": "transport",
+    "title": "搭乘公車",
+    "description": "搭乘公車時詢問目的地與下車資訊。",
+    "expressions": ["이 버스가 가요?", "여기서 내려요?"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "이 버스가 시청에 가요?",
+        "roman": "I beoseuga sicheonge gayo?",
+        "meaning": "這班公車會到市政府嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 가요.",
+        "roman": "Ne, gayo.",
+        "meaning": "會，會到。"
+      },
+      {
+        "speaker": "A",
+        "korean": "몇 정거장 더 가야 해요?",
+        "roman": "Myeot jeonggeojang deo gaya haeyo?",
+        "meaning": "還要坐幾站？"
+      },
+      {
+        "speaker": "B",
+        "korean": "세 정거장 더 가세요.",
+        "roman": "Se jeonggeojang deo gaseyo.",
+        "meaning": "再坐三站。"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "category": "transport",
+    "title": "詢問末班車",
+    "description": "確認地鐵或公車的末班車時間。",
+    "expressions": ["막차가 몇 시예요?", "아직 탈 수 있어요?"],
+    "dialogues": [
+      {
+        "speaker": "A",
+        "korean": "막차가 몇 시예요?",
+        "roman": "Makchaga myeot siyeyo?",
+        "meaning": "末班車是幾點？"
+      },
+      {
+        "speaker": "B",
+        "korean": "밤 열두 시쯤이에요.",
+        "roman": "Bam yeoldu sijjeum-ieyo.",
+        "meaning": "大約晚上十二點。"
+      },
+      {
+        "speaker": "A",
+        "korean": "아직 탈 수 있어요?",
+        "roman": "Ajik tal su isseoyo?",
+        "meaning": "現在還搭得到嗎？"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 서두르세요.",
+        "roman": "Ne, seodureuseyo.",
+        "meaning": "可以，請快一點。"
+      }
+    ]
+  }
+]

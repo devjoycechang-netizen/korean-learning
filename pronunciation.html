@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>發音練習 - 韓語學習</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🇰🇷 韓語學習</h1>        
+    </header>
+
+    <nav class="navbar">
+            <a href="index.html">首頁</a>
+            <a href="alphabet.html">韓文字母</a>
+            <a href="pronunciation.html" class="active">發音練習</a>
+            <a href="vocabulary.html">單字學習</a>
+            <a href="vocabulary-practice.html">單字測驗</a>
+            <a href="grammar.html">文法學習</a>
+            <a href="grammar-practice.html">文法練習</a>
+            <a href="conversation.html">日常會話</a>
+            <a href="quiz.html">綜合測驗</a>
+        </nav>
+
+    <main class="container">
+
+        <section class="page-intro">
+            <h2>🔊 韓文發音練習</h2>
+            <p>從基本音節開始，逐步熟悉韓文拼讀方式。</p>
+        </section>
+
+        <section class="pronunciation-section">
+
+            <div class="pronunciation-tabs" id="pronunciationTabs"></div>
+
+            <div class="pronunciation-toolbar">
+                <p id="pronunciationDescription"></p>
+                <button id="randomPronunciation" class="primary-btn">
+                    🎲 隨機練習
+                </button>
+            </div>
+
+            <div class="pronunciation-grid" id="pronunciationList"></div>
+
+            <div class="pronunciation-detail" id="pronunciationDetail">
+                <div class="pronunciation-character">가</div>
+                <h3>請選擇一個音節</h3>
+                <p>點擊上方音節卡片，即可查看發音資訊。</p>
+            </div>
+
+        </section>
+
+        <section class="pronunciation-tips">
+            <h3>📌 韓文拼讀小知識</h3>
+
+            <div class="tip-card">
+                <h4>1. 子音＋母音</h4>
+                <p>韓文音節通常由子音和母音組合而成，例如：ㄱ＋ㅏ＝가。</p>
+            </div>
+
+            <div class="tip-card">
+                <h4>2. 收音（받침）</h4>
+                <p>音節下方的子音稱為收音，例如：간、감、강。</p>
+            </div>
+
+            <div class="tip-card">
+                <h4>3. 母音位置</h4>
+                <p>母音可能位於子音右側或下方，依母音種類決定排列方式。</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>韓語學習網站 © 2026</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/pronunciation.js"></script>
+
+</body>
+</html>
