@@ -5,7 +5,7 @@ const pronunciationData = [
         title: "基本拼讀",
         description: "練習基本子音與母音的組合。",
         items: [
-            { char: "가", roman: "ga", sound: "ㄍ＋ㅏ", description: "基本音節練習" },
+            { char: "가", roman: "ga", sound: "ㄱ＋ㅏ", description: "基本音節練習" },
             { char: "나", roman: "na", sound: "ㄴ＋ㅏ", description: "基本音節練習" },
             { char: "다", roman: "da", sound: "ㄷ＋ㅏ", description: "基本音節練習" },
             { char: "라", roman: "ra", sound: "ㄹ＋ㅏ", description: "基本音節練習" },
@@ -84,7 +84,6 @@ const pronunciationData = [
 
 const pronunciationTabs = document.getElementById("pronunciationTabs");
 const pronunciationList = document.getElementById("pronunciationList");
-const pronunciationDetail = document.getElementById("pronunciationDetail");
 const pronunciationDescription = document.getElementById("pronunciationDescription");
 const randomButton = document.getElementById("randomPronunciation");
 
@@ -102,10 +101,13 @@ function renderPronunciationTabs() {
         button.className = category.category === currentCategory ? "active" : "";
 
         button.addEventListener("click", () => {
+            window.speechSynthesis?.cancel();
+
             currentCategory = category.category;
+            selectedItem = null;
+
             renderPronunciationTabs();
             renderPronunciationList();
-            resetPronunciationDetail();
         });
 
         pronunciationTabs.appendChild(button);
@@ -127,54 +129,82 @@ function renderPronunciationList() {
     pronunciationList.innerHTML = "";
 
     category.items.forEach(item => {
-        const card = document.createElement("button");
+        const wrapper = document.createElement("div");
+        wrapper.className = "pronunciation-card-wrapper";
 
+        const card = document.createElement("button");
         card.className = "pronunciation-card";
+        card.type = "button";
+        card.setAttribute("aria-expanded", "false");
+
         card.innerHTML = `
             <span class="pronunciation-card-char">${item.char}</span>
             <span class="pronunciation-card-roman">${item.roman}</span>
+            <span class="pronunciation-card-hint">點擊聽發音</span>
+        `;
+
+        const detail = document.createElement("div");
+        detail.className = "pronunciation-inline-detail";
+        detail.hidden = true;
+
+        detail.innerHTML = `
+            <div class="pronunciation-inline-divider"></div>
+            <h3>發音資訊</h3>
+            <p><strong>羅馬拼音：</strong>${item.roman}</p>
+            <p><strong>組合方式：</strong>${item.sound}</p>
+            <p>${item.description}</p>
         `;
 
         card.addEventListener("click", () => {
-            showPronunciationDetail(item);
+            if (selectedItem === item) {
+                closePronunciationDetail();
+                return;
+            }
+
+            openPronunciationDetail(item, wrapper, detail, card);
         });
 
-        pronunciationList.appendChild(card);
+        wrapper.appendChild(card);
+        wrapper.appendChild(detail);
+        pronunciationList.appendChild(wrapper);
     });
 }
 
-// 顯示選取音節資訊
-function showPronunciationDetail(item) {
+// 展開音節資訊並播放
+function openPronunciationDetail(item, wrapper, detail, card) {
+    closePronunciationDetail();
+
     selectedItem = item;
 
-    pronunciationDetail.innerHTML = `
-        <div class="pronunciation-character">${item.char}</div>
-        <h3>${item.roman}</h3>
-        <p>組合方式：${item.sound}</p>
-        <p>${item.description}</p>
-        <button class="primary-btn" id="playPronunciation">
-            🔊 播放發音
-        </button>
-    `;
+    wrapper.classList.add("active");
+    card.classList.add("active");
+    card.setAttribute("aria-expanded", "true");
+    detail.hidden = false;
 
-    document.getElementById("playPronunciation")
-        .addEventListener("click", () => {
-            speakKorean(item.char);
-        });
-
-    // 選取音節後也自動播放
     speakKorean(item.char);
 }
 
-// 重設詳細資訊
-function resetPronunciationDetail() {
-    selectedItem = null;
+// 收合目前展開的卡片
+function closePronunciationDetail() {
+    window.speechSynthesis?.cancel();
 
-    pronunciationDetail.innerHTML = `
-        <div class="pronunciation-character">가</div>
-        <h3>請選擇一個音節</h3>
-        <p>點擊上方音節卡片，即可查看發音資訊。</p>
-    `;
+    document.querySelectorAll(".pronunciation-card-wrapper").forEach(wrapper => {
+        wrapper.classList.remove("active");
+
+        const card = wrapper.querySelector(".pronunciation-card");
+        const detail = wrapper.querySelector(".pronunciation-inline-detail");
+
+        if (card) {
+            card.classList.remove("active");
+            card.setAttribute("aria-expanded", "false");
+        }
+
+        if (detail) {
+            detail.hidden = true;
+        }
+    });
+
+    selectedItem = null;
 }
 
 // 播放韓文發音
@@ -183,6 +213,8 @@ function speakKorean(text) {
         alert("目前瀏覽器不支援語音播放功能。");
         return;
     }
+
+    window.speechSynthesis.cancel();
 
     const voices = window.speechSynthesis.getVoices();
 
@@ -194,8 +226,6 @@ function speakKorean(text) {
         alert("目前找不到韓文語音，請先安裝韓文語音套件。");
         return;
     }
-
-    window.speechSynthesis.cancel();
 
     const speech = new SpeechSynthesisUtterance(text);
     speech.lang = "ko-KR";
@@ -215,7 +245,22 @@ function randomPronunciation() {
 
     const item = category.items[randomIndex];
 
-    showPronunciationDetail(item);
+    const wrappers = Array.from(
+        pronunciationList.querySelectorAll(".pronunciation-card-wrapper")
+    );
+
+    const index = category.items.indexOf(item);
+    const wrapper = wrappers[index];
+
+    const card = wrapper.querySelector(".pronunciation-card");
+    const detail = wrapper.querySelector(".pronunciation-inline-detail");
+
+    openPronunciationDetail(item, wrapper, detail, card);
+
+    wrapper.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
 }
 
 // 初始化

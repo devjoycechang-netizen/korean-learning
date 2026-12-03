@@ -2147,3 +2147,124 @@ body {
     }
 
 }
+
+
+/* ================================
+   發音練習：卡片內展開詳細資訊
+================================ */
+
+.pronunciation-grid {
+    align-items: start;
+}
+
+.pronunciation-card-wrapper {
+    min-width: 0;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #fff;
+    border: 2px solid #f3dce5;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.pronunciation-card-wrapper.active {
+    border-color: #e78ba9;
+    box-shadow: 0 4px 14px rgba(220, 120, 155, 0.15);
+}
+
+.pronunciation-card-wrapper .pronunciation-card {
+    width: 100%;
+    min-height: 115px;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 15px 8px;
+    cursor: pointer;
+}
+
+.pronunciation-card-wrapper.active .pronunciation-card {
+    background: #fff0f5;
+}
+
+.pronunciation-card-hint {
+    font-size: 11px;
+    color: #b47b91;
+    margin-top: 3px;
+}
+
+.pronunciation-inline-detail {
+    padding: 0 12px 15px;
+    text-align: center;
+    animation: pronunciationDetailShow 0.2s ease;
+}
+
+.pronunciation-inline-detail[hidden] {
+    display: none;
+}
+
+.pronunciation-inline-divider {
+    height: 1px;
+    background: #f1d8e2;
+    margin-bottom: 12px;
+}
+
+.pronunciation-inline-detail h3 {
+    color: #bd6686;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.pronunciation-inline-detail p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 6px 0;
+    color: #555;
+    overflow-wrap: anywhere;
+}
+
+@keyframes pronunciationDetailShow {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .pronunciation-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .pronunciation-card-wrapper .pronunciation-card {
+        min-height: 100px;
+    }
+
+    .pronunciation-inline-detail {
+        padding: 0 7px 12px;
+    }
+
+    .pronunciation-inline-detail p {
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .pronunciation-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
