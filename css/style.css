@@ -2383,3 +2383,119 @@ body {
     }
 
 }
+
+
+/* ================================
+   文法卡片內展開詳細資訊
+================================ */
+
+.grammar-card {
+    overflow: hidden;
+    transition: all 0.25s ease;
+}
+
+.grammar-card.expanded {
+    border-color: #e9a4c0;
+    box-shadow: 0 5px 18px rgba(220, 130, 165, 0.15);
+}
+
+.grammar-detail-button {
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+.grammar-inline-detail {
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px solid #f0d5df;
+    animation: grammarDetailShow 0.25s ease;
+}
+
+.grammar-inline-detail[hidden] {
+    display: none;
+}
+
+.grammar-info-block {
+    margin-bottom: 22px;
+}
+
+.grammar-info-block h4 {
+    margin-bottom: 10px;
+    color: #bd668c;
+}
+
+.grammar-info-block p {
+    line-height: 1.8;
+}
+
+.grammar-example {
+    padding: 15px;
+    margin: 12px 0;
+    background: #fff5f8;
+    border-radius: 12px;
+}
+
+.grammar-example-korean-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.grammar-example-korean {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #a94f77;
+}
+
+.grammar-example-roman {
+    margin: 8px 0;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.grammar-example-meaning {
+    margin: 0;
+    color: #555;
+}
+
+.grammar-speak-button {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #f8dce8;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.2s;
+}
+
+.grammar-speak-button:hover {
+    background: #edbfd2;
+    transform: scale(1.08);
+}
+
+.grammar-tip {
+    padding: 15px;
+    background: #fff8e9;
+    border-left: 4px solid #edc36e;
+    border-radius: 8px;
+}
+
+.grammar-tip p {
+    margin-bottom: 0;
+    line-height: 1.8;
+}
+
+@keyframes grammarDetailShow {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
