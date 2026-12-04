@@ -1,3 +1,4 @@
+
 const quizSetup = document.getElementById("quizSetup");
 const quizContainer = document.getElementById("quizContainer");
 const quizResult = document.getElementById("quizResult");
@@ -37,11 +38,21 @@ let correctCount = 0;
 let categoryScores = {};
 let selectedCategories = [];
 let totalQuestions = 10;
+let answered = false;
 
 
-// 打亂陣列
+// 隨機排序
 function shuffle(array) {
-    return [...array].sort(() => Math.random() - 0.5);
+    const shuffled = [...array];
+
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+
+        [shuffled[i], shuffled[j]] =
+            [shuffled[j], shuffled[i]];
+    }
+
+    return shuffled;
 }
 
 
@@ -112,8 +123,6 @@ async function loadQuizData() {
             ...createConversationQuestions(conversationData)
         ];
 
-        //console.log("綜合測驗題庫：", questionBank);
-
         if (questionBank.length === 0) {
             throw new Error("沒有讀取到任何測驗題目");
         }
@@ -122,7 +131,7 @@ async function loadQuizData() {
         startQuizButton.textContent = "開始測驗";
 
     } catch (error) {
-        console.error(error);
+        console.error("綜合測驗資料載入失敗：", error);
 
         startQuizButton.disabled = true;
         startQuizButton.textContent = "測驗資料載入失敗";
@@ -228,6 +237,7 @@ function createConversationQuestions(data) {
 // 建立每題的四個選項
 function prepareQuestionOptions(question, allQuestions) {
 
+    // 取得不重複的錯誤答案
     const wrongAnswers = [
         ...new Set(
             allQuestions
@@ -239,6 +249,7 @@ function prepareQuestionOptions(question, allQuestions) {
         )
     ];
 
+    // 正確答案加上三個不同的錯誤答案
     const choices = shuffle([
         question.answer,
         ...shuffle(wrongAnswers).slice(0, 3)
@@ -267,17 +278,29 @@ function startQuiz() {
 
     totalQuestions = Number(
         document.getElementById("questionCount").value
-    );
+    ) || 10;
 
     const availableQuestions = questionBank.filter(item =>
         selectedCategories.includes(item.category)
     );
 
+    // 確認題目數量
     if (availableQuestions.length < 4) {
         alert("目前選擇的範圍題目不足，請選擇其他分類。");
         return;
     }
 
+    // 確認是否有足夠的不同答案
+    const uniqueAnswers = new Set(
+        availableQuestions.map(item => item.answer)
+    );
+
+    if (uniqueAnswers.size < 4) {
+        alert("目前選擇的範圍不足以提供四個不同選項，請選擇其他分類。");
+        return;
+    }
+
+    // 隨機抽取題目
     const selectedQuestions = shuffle(availableQuestions)
         .slice(0, Math.min(totalQuestions, availableQuestions.length));
 
@@ -287,6 +310,7 @@ function startQuiz() {
 
     currentQuestionIndex = 0;
     correctCount = 0;
+    answered = false;
     categoryScores = {};
 
     selectedCategories.forEach(category => {
@@ -306,6 +330,8 @@ function startQuiz() {
 
 // 顯示題目
 function showQuestion() {
+    answered = false;
+
     const question = quizQuestions[currentQuestionIndex];
 
     quizProgressText.textContent =
@@ -348,6 +374,10 @@ function showQuestion() {
 
 // 判斷答案
 function checkAnswer(selectedAnswer, question, selectedButton) {
+    if (answered) return;
+
+    answered = true;
+
     const buttons = quizOptions.querySelectorAll("button");
 
     buttons.forEach(button => {

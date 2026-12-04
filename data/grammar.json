@@ -1,4 +1,3 @@
-
 [
   {
     "id": 1,
@@ -9,16 +8,8 @@
     "description": "用於正式、禮貌的場合，表示某人或某物是什麼。常見於自我介紹、正式對話及公開場合。",
     "usage": "接在名詞後面，用來表達身分、職業或事物。",
     "examples": [
-      {
-        "korean": "저는 학생입니다.",
-        "roman": "Jeoneun haksaengimnida.",
-        "meaning": "我是學生。"
-      },
-      {
-        "korean": "여기는 학교입니다.",
-        "roman": "Yeogineun hakgyoimnida.",
-        "meaning": "這裡是學校。"
-      }
+      {"korean": "저는 학생입니다.", "roman": "Jeoneun haksaengimnida.", "meaning": "我是學生。"},
+      {"korean": "여기는 학교입니다.", "roman": "Yeogineun hakgyoimnida.", "meaning": "這裡是學校。"}
     ],
     "tip": "입니다 是正式禮貌體，日常對話也常使用較自然的 이에요 / 예요。"
   },
@@ -31,16 +22,8 @@
     "description": "日常生活中非常常用的禮貌表達，用來說明身分或介紹事物。",
     "usage": "名詞有收音時使用 이에요，沒有收音時使用 예요。",
     "examples": [
-      {
-        "korean": "저는 회사원이에요.",
-        "roman": "Jeoneun hoesawon-ieyo.",
-        "meaning": "我是上班族。"
-      },
-      {
-        "korean": "이것은 커피예요.",
-        "roman": "Igeoseun keopiyeyo.",
-        "meaning": "這是咖啡。"
-      }
+      {"korean": "저는 회사원이에요.", "roman": "Jeoneun hoesawon-ieyo.", "meaning": "我是上班族。"},
+      {"korean": "이것은 커피예요.", "roman": "Igeoseun keopiyeyo.", "meaning": "這是咖啡。"}
     ],
     "tip": "이에요 / 예요 是日常對話常見的禮貌語氣，不要和正式體 입니다 混淆。"
   },
@@ -49,20 +32,12 @@
     "category": "basic",
     "title": "아니에요",
     "meaning": "不是……",
-    "form": "名詞 + 이/가 아니에요",
+    "form": "有收音的名詞 + 이 아니에요；沒有收音的名詞 + 가 아니에요",
     "description": "用來否定名詞，表示某人或某物不是某種身分或事物。",
     "usage": "名詞有收音時使用 이 아니에요，沒有收音時使用 가 아니에요。",
     "examples": [
-      {
-        "korean": "저는 학생이 아니에요.",
-        "roman": "Jeoneun haksaengi anieyo.",
-        "meaning": "我不是學生。"
-      },
-      {
-        "korean": "이것은 물이 아니에요.",
-        "roman": "Igeoseun muri anieyo.",
-        "meaning": "這不是水。"
-      }
+      {"korean": "저는 학생이 아니에요.", "roman": "Jeoneun haksaengi anieyo.", "meaning": "我不是學生。"},
+      {"korean": "이것은 물이 아니에요.", "roman": "Igeoseun muri anieyo.", "meaning": "這不是水。"}
     ],
     "tip": "아니에요 是否定名詞的表達，不要與動詞否定形式 안 混淆。"
   },
@@ -73,18 +48,10 @@
     "meaning": "有 / 沒有、在 / 不在",
     "form": "名詞 + 이/가 있어요 / 없어요",
     "description": "表示某物存在、不存在，或某人擁有、沒有某物。",
-    "usage": "有收音的名詞後使用 이가，沒有收音的名詞後使用 가。",
+    "usage": "有收音的名詞後使用 이，沒有收音的名詞後使用 가。",
     "examples": [
-      {
-        "korean": "시간이 있어요.",
-        "roman": "Sigani isseoyo.",
-        "meaning": "有時間。"
-      },
-      {
-        "korean": "돈이 없어요.",
-        "roman": "Doni eopseoyo.",
-        "meaning": "沒有錢。"
-      }
+      {"korean": "시간이 있어요.", "roman": "Sigani isseoyo.", "meaning": "有時間。"},
+      {"korean": "돈이 없어요.", "roman": "Doni eopseoyo.", "meaning": "沒有錢。"}
     ],
     "tip": "있어요 也能表示人或物在某個地方，例如 친구가 집에 있어요（朋友在家）。"
   },
@@ -97,16 +64,8 @@
     "description": "在點餐、購物或請求他人給予物品時使用。",
     "usage": "將想要的物品名稱放在 주세요 前面。",
     "examples": [
-      {
-        "korean": "물 주세요.",
-        "roman": "Mul juseyo.",
-        "meaning": "請給我水。"
-      },
-      {
-        "korean": "커피 한 잔 주세요.",
-        "roman": "Keopi han jan juseyo.",
-        "meaning": "請給我一杯咖啡。"
-      }
+      {"korean": "물 주세요.", "roman": "Mul juseyo.", "meaning": "請給我水。"},
+      {"korean": "커피 한 잔 주세요.", "roman": "Keopi han jan juseyo.", "meaning": "請給我一杯咖啡。"}
     ],
     "tip": "주세요 是非常實用的禮貌請求句型，旅行時經常會用到。"
   },
@@ -119,16 +78,8 @@
     "description": "用來標示句子的主題，表示接下來要談論的對象，也常用於對比。",
     "usage": "有收音使用 은，沒有收音使用 는。",
     "examples": [
-      {
-        "korean": "저는 대만 사람이에요.",
-        "roman": "Jeoneun Daeman saramieyo.",
-        "meaning": "我是台灣人。"
-      },
-      {
-        "korean": "오늘은 날씨가 좋아요.",
-        "roman": "Oneureun nalssiga joayo.",
-        "meaning": "今天天氣很好。"
-      }
+      {"korean": "저는 대만 사람이에요.", "roman": "Jeoneun Daeman saramieyo.", "meaning": "我是台灣人。"},
+      {"korean": "오늘은 날씨가 좋아요.", "roman": "Oneureun nalssiga joayo.", "meaning": "今天天氣很好。"}
     ],
     "tip": "은/는 著重主題或對比；與表示主語的 이/가 用法不同。"
   },
@@ -141,16 +92,8 @@
     "description": "用來標示句子的主語，常用於說明誰或什麼事物具有某種狀態。",
     "usage": "有收音使用 이，沒有收音使用 가。",
     "examples": [
-      {
-        "korean": "친구가 와요.",
-        "roman": "Chinguga wayo.",
-        "meaning": "朋友來了。"
-      },
-      {
-        "korean": "비가 와요.",
-        "roman": "Biga wayo.",
-        "meaning": "下雨了。"
-      }
+      {"korean": "친구가 와요.", "roman": "Chinguga wayo.", "meaning": "朋友來了。"},
+      {"korean": "비가 와요.", "roman": "Biga wayo.", "meaning": "下雨了。"}
     ],
     "tip": "新資訊、強調主語時常使用 이/가。"
   },
@@ -163,16 +106,8 @@
     "description": "標示動作所作用的對象，也就是中文常說的受詞。",
     "usage": "有收音使用 을，沒有收音使用 를。",
     "examples": [
-      {
-        "korean": "밥을 먹어요.",
-        "roman": "Babeul meogeoyo.",
-        "meaning": "吃飯。"
-      },
-      {
-        "korean": "책을 읽어요.",
-        "roman": "Chaegeul ilgeoyo.",
-        "meaning": "讀書。"
-      }
+      {"korean": "밥을 먹어요.", "roman": "Babeul meogeoyo.", "meaning": "吃飯。"},
+      {"korean": "책을 읽어요.", "roman": "Chaegeul ilgeoyo.", "meaning": "讀書。"}
     ],
     "tip": "動詞前面若有明確的動作對象，通常會使用 을/를。"
   },
@@ -185,16 +120,8 @@
     "description": "可表示動作到達的目的地、事情發生的時間，或人事物存在的位置。",
     "usage": "接在時間或地點名詞後面。",
     "examples": [
-      {
-        "korean": "학교에 가요.",
-        "roman": "Hakgyoe gayo.",
-        "meaning": "去學校。"
-      },
-      {
-        "korean": "세 시에 만나요.",
-        "roman": "Se sie mannayo.",
-        "meaning": "三點見面。"
-      }
+      {"korean": "학교에 가요.", "roman": "Hakgyoe gayo.", "meaning": "去學校。"},
+      {"korean": "세 시에 만나요.", "roman": "Se sie mannayo.", "meaning": "三點見面。"}
     ],
     "tip": "表示目的地或存在位置時常用 에；表示動作進行的場所通常用 에서。"
   },
@@ -207,16 +134,8 @@
     "description": "表示動作進行的場所，也可以表示出發或來源的地點。",
     "usage": "接在進行動作的地點名詞後面。",
     "examples": [
-      {
-        "korean": "도서관에서 공부해요.",
-        "roman": "Doseogwaneseo gongbuhaeyo.",
-        "meaning": "在圖書館讀書。"
-      },
-      {
-        "korean": "집에서 쉬어요.",
-        "roman": "Jibeseo swieoyo.",
-        "meaning": "在家休息。"
-      }
+      {"korean": "도서관에서 공부해요.", "roman": "Doseogwaneseo gongbuhaeyo.", "meaning": "在圖書館讀書。"},
+      {"korean": "집에서 쉬어요.", "roman": "Jibeseo swieoyo.", "meaning": "在家休息。"}
     ],
     "tip": "에 常表示目的地或存在位置，에서 常表示動作發生的場所。"
   },
@@ -229,16 +148,8 @@
     "description": "表示附加或相同的情況，相當於中文的「也」。",
     "usage": "通常取代原本的 은/는 或 이/가，接在名詞後面。",
     "examples": [
-      {
-        "korean": "저도 학생이에요.",
-        "roman": "Jeodo haksaengieyo.",
-        "meaning": "我也是學生。"
-      },
-      {
-        "korean": "커피도 좋아해요.",
-        "roman": "Keopido joahaeyo.",
-        "meaning": "咖啡也喜歡。"
-      }
+      {"korean": "저도 학생이에요.", "roman": "Jeodo haksaengieyo.", "meaning": "我也是學生。"},
+      {"korean": "커피도 좋아해요.", "roman": "Keopido joahaeyo.", "meaning": "咖啡也喜歡。"}
     ],
     "tip": "도 有「也」的意思，使用時通常不再同時加上 은/는 或 이/가。"
   },
@@ -251,16 +162,8 @@
     "description": "用來連接名詞，表示兩個人、物品或事物一起出現。",
     "usage": "와/과 較常見於書面或正式表達；하고 常用於日常口語。",
     "examples": [
-      {
-        "korean": "친구와 영화 봐요.",
-        "roman": "Chinguwa yeonghwa bwayo.",
-        "meaning": "和朋友看電影。"
-      },
-      {
-        "korean": "빵하고 우유를 샀어요.",
-        "roman": "Ppanghago uyureul sasseoyo.",
-        "meaning": "買了麵包和牛奶。"
-      }
+      {"korean": "친구와 영화 봐요.", "roman": "Chinguwa yeonghwa bwayo.", "meaning": "和朋友看電影。"},
+      {"korean": "빵하고 우유를 샀어요.", "roman": "Ppanghago uyureul sasseoyo.", "meaning": "買了麵包和牛奶。"}
     ],
     "tip": "하고 不需要依照有沒有收音改變形式。"
   },
@@ -273,16 +176,8 @@
     "description": "韓文日常對話最常見的基本禮貌句尾，用來表達現在的動作或狀態。",
     "usage": "詞幹最後母音為 ㅏ、ㅗ 時通常使用 아요，其餘通常使用 어요；하다 變成 해요。",
     "examples": [
-      {
-        "korean": "저는 밥을 먹어요.",
-        "roman": "Jeoneun babeul meogeoyo.",
-        "meaning": "我吃飯。"
-      },
-      {
-        "korean": "날씨가 좋아요.",
-        "roman": "Nalssiga joayo.",
-        "meaning": "天氣很好。"
-      }
+      {"korean": "저는 밥을 먹어요.", "roman": "Jeoneun babeul meogeoyo.", "meaning": "我吃飯。"},
+      {"korean": "날씨가 좋아요.", "roman": "Nalssiga joayo.", "meaning": "天氣很好。"}
     ],
     "tip": "實際變化時會發生母音縮約，例如 가다 → 가요、오다 → 와요。"
   },
@@ -295,16 +190,8 @@
     "description": "하다 是韓文非常常見的動詞，能與許多名詞組合形成動作。",
     "usage": "名詞 + 하다 表示進行該活動，日常禮貌體通常變成 해요。",
     "examples": [
-      {
-        "korean": "공부해요.",
-        "roman": "Gongbuhaeyo.",
-        "meaning": "讀書。"
-      },
-      {
-        "korean": "운동해요.",
-        "roman": "Undonghaeyo.",
-        "meaning": "運動。"
-      }
+      {"korean": "공부해요.", "roman": "Gongbuhaeyo.", "meaning": "讀書。"},
+      {"korean": "운동해요.", "roman": "Undonghaeyo.", "meaning": "運動。"}
     ],
     "tip": "하다 動詞的現在式常變成 해요，例如 일하다 → 일해요。"
   },
@@ -317,16 +204,8 @@
     "description": "用來表達說話者想做某件事情的願望。",
     "usage": "去掉動詞原形的 다，再加上 고 싶어요。",
     "examples": [
-      {
-        "korean": "한국에 가고 싶어요.",
-        "roman": "Hanguge gago sipeoyo.",
-        "meaning": "我想去韓國。"
-      },
-      {
-        "korean": "한국어를 배우고 싶어요.",
-        "roman": "Hangugeoreul baeugo sipeoyo.",
-        "meaning": "我想學韓文。"
-      }
+      {"korean": "한국에 가고 싶어요.", "roman": "Hanguge gago sipeoyo.", "meaning": "我想去韓國。"},
+      {"korean": "한국어를 배우고 싶어요.", "roman": "Hangugeoreul baeugo sipeoyo.", "meaning": "我想學韓文。"}
     ],
     "tip": "描述第三人稱的願望時，常見形式為 고 싶어해요。"
   },
@@ -339,16 +218,8 @@
     "description": "表示某個動作正在進行中，相當於中文的「正在」。",
     "usage": "去掉動詞原形的 다，再加上 고 있어요。",
     "examples": [
-      {
-        "korean": "밥을 먹고 있어요.",
-        "roman": "Babeul meokgo isseoyo.",
-        "meaning": "正在吃飯。"
-      },
-      {
-        "korean": "책을 읽고 있어요.",
-        "roman": "Chaegeul ilkgo isseoyo.",
-        "meaning": "正在看書。"
-      }
+      {"korean": "밥을 먹고 있어요.", "roman": "Babeul meokgo isseoyo.", "meaning": "正在吃飯。"},
+      {"korean": "책을 읽고 있어요.", "roman": "Chaegeul ilkgo isseoyo.", "meaning": "正在看書。"}
     ],
     "tip": "此句型主要表示動作進行中，並非所有動詞都適合直接使用。"
   },
@@ -361,16 +232,8 @@
     "description": "用來否定動作或狀態，相當於中文的「不」。",
     "usage": "去掉原形的 다，再加上 지 않아요。",
     "examples": [
-      {
-        "korean": "커피를 마시지 않아요.",
-        "roman": "Keopireul masiji anayo.",
-        "meaning": "不喝咖啡。"
-      },
-      {
-        "korean": "오늘은 춥지 않아요.",
-        "roman": "Oneureun chupji anayo.",
-        "meaning": "今天不冷。"
-      }
+      {"korean": "커피를 마시지 않아요.", "roman": "Keopireul masiji anayo.", "meaning": "不喝咖啡。"},
+      {"korean": "오늘은 춥지 않아요.", "roman": "Oneureun chupji anayo.", "meaning": "今天不冷。"}
     ],
     "tip": "也可以使用 안 + 動詞/形容詞，例如 안 먹어요（不吃）。"
   },
@@ -383,16 +246,8 @@
     "description": "用來有禮貌地請對方幫忙完成某個動作。",
     "usage": "先將動詞變成 아/어 形式，再加上 주세요。",
     "examples": [
-      {
-        "korean": "천천히 말해 주세요.",
-        "roman": "Cheoncheonhi malhae juseyo.",
-        "meaning": "請慢慢說。"
-      },
-      {
-        "korean": "도와 주세요.",
-        "roman": "Dowa juseyo.",
-        "meaning": "請幫幫我。"
-      }
+      {"korean": "천천히 말해 주세요.", "roman": "Cheoncheonhi malhae juseyo.", "meaning": "請慢慢說。"},
+      {"korean": "도와 주세요.", "roman": "Dowa juseyo.", "meaning": "請幫幫我。"}
     ],
     "tip": "比單純使用命令句更有禮貌，日常請求時很常見。"
   },
@@ -405,16 +260,8 @@
     "description": "用來描述已經發生的動作或過去的狀態。",
     "usage": "詞幹最後母音為 ㅏ、ㅗ 時通常使用 았어요，其餘通常使用 었어요；하다 變成 했어요。",
     "examples": [
-      {
-        "korean": "어제 영화를 봤어요.",
-        "roman": "Eoje yeonghwareul bwasseoyo.",
-        "meaning": "昨天看了電影。"
-      },
-      {
-        "korean": "아침을 먹었어요.",
-        "roman": "Achimeul meogeosseoyo.",
-        "meaning": "吃了早餐。"
-      }
+      {"korean": "어제 영화를 봤어요.", "roman": "Eoje yeonghwareul bwasseoyo.", "meaning": "昨天看了電影。"},
+      {"korean": "아침을 먹었어요.", "roman": "Achimeul meogeosseoyo.", "meaning": "吃了早餐。"}
     ],
     "tip": "過去式常會搭配 어제（昨天）、지난주（上週）等時間詞。"
   },
@@ -423,20 +270,12 @@
     "category": "tense",
     "title": "(으)ㄹ 거예요",
     "meaning": "將要……、打算……",
-    "form": "有收音的詞幹 + 을 거예요；無收音的詞幹 + ㄹ 거예요",
+    "form": "有收音的詞幹 + 을 거예요；沒有收音的詞幹 + ㄹ 거예요",
     "description": "表示未來計畫、預測或打算，相當於中文的「將會」或「打算」。",
-    "usage": "有收音加 을 거예요，沒有收音加 ㄹ 거예요；以 ㄹ 結尾時直接加 거예요。",
+    "usage": "有收音加 을 거예요，沒有收音加 ㄹ 거예요；以 ㄹ 收音結尾時直接加 거예요。",
     "examples": [
-      {
-        "korean": "내일 한국에 갈 거예요.",
-        "roman": "Naeil Hanguge gal geoyeyo.",
-        "meaning": "明天要去韓國。"
-      },
-      {
-        "korean": "저녁에 공부할 거예요.",
-        "roman": "Jeonyeoge gongbuhal geoyeyo.",
-        "meaning": "晚上要讀書。"
-      }
+      {"korean": "내일 한국에 갈 거예요.", "roman": "Naeil Hanguge gal geoyeyo.", "meaning": "明天要去韓國。"},
+      {"korean": "저녁에 공부할 거예요.", "roman": "Jeonyeoge gongbuhal geoyeyo.", "meaning": "晚上要讀書。"}
     ],
     "tip": "此句型常用來表達未來的計畫，也可以表示說話者的推測。"
   },
@@ -449,16 +288,8 @@
     "description": "用來描述過去曾經有過的願望或想法。",
     "usage": "動詞詞幹後加 고 싶었어요。",
     "examples": [
-      {
-        "korean": "어렸을 때 가수가 되고 싶었어요.",
-        "roman": "Eoryeosseul ttae gasuga doego sipeosseoyo.",
-        "meaning": "小時候想成為歌手。"
-      },
-      {
-        "korean": "한국 음식을 먹고 싶었어요.",
-        "roman": "Hanguk eumsigeul meokgo sipeosseoyo.",
-        "meaning": "以前想吃韓國料理。"
-      }
+      {"korean": "어렸을 때 가수가 되고 싶었어요.", "roman": "Eoryeosseul ttae gasuga doego sipeosseoyo.", "meaning": "小時候想成為歌手。"},
+      {"korean": "한국 음식을 먹고 싶었어요.", "roman": "Hanguk eumsigeul meokgo sipeosseoyo.", "meaning": "以前想吃韓國料理。"}
     ],
     "tip": "與現在式 고 싶어요 相比，고 싶었어요 表示過去的願望。"
   },
@@ -467,20 +298,12 @@
     "category": "honorific",
     "title": "(으)세요",
     "meaning": "請……、尊敬語句尾",
-    "form": "有收音的動詞詞幹 + 으세요；無收音的動詞詞幹 + 세요",
+    "form": "有收音的動詞詞幹 + 으세요；沒有收音的動詞詞幹 + 세요",
     "description": "用於尊敬對方或第三人稱的動作，也常用於禮貌地提出請求。",
     "usage": "依詞幹有無收音選擇 으세요 或 세요；特殊動詞可能有不規則變化。",
     "examples": [
-      {
-        "korean": "여기 앉으세요.",
-        "roman": "Yeogi anjeuseyo.",
-        "meaning": "請坐這裡。"
-      },
-      {
-        "korean": "안녕하세요?",
-        "roman": "Annyeonghaseyo?",
-        "meaning": "您好。"
-      }
+      {"korean": "여기 앉으세요.", "roman": "Yeogi anjeuseyo.", "meaning": "請坐這裡。"},
+      {"korean": "안녕하세요?", "roman": "Annyeonghaseyo?", "meaning": "您好。"}
     ],
     "tip": "세요 常用於日常禮貌請求；描述長輩或需要尊敬的人時，也會用來表達尊敬。"
   },
@@ -489,20 +312,12 @@
     "category": "honorific",
     "title": "(으)십시오",
     "meaning": "請……（正式敬語）",
-    "form": "有收音的動詞詞幹 + 으십시오；無收音的動詞詞幹 + 십시오",
+    "form": "有收音的動詞詞幹 + 으십시오；沒有收音的動詞詞幹 + 십시오",
     "description": "正式場合使用的敬語命令或請求句尾，常出現在公告、廣播或服務場合。",
     "usage": "依詞幹有無收音選擇 으십시오 或 십시오。",
     "examples": [
-      {
-        "korean": "잠시 기다리십시오.",
-        "roman": "Jamsi gidarisipsio.",
-        "meaning": "請稍候。"
-      },
-      {
-        "korean": "안전벨트를 매십시오.",
-        "roman": "Anjeonbelteureul maesipsio.",
-        "meaning": "請繫上安全帶。"
-      }
+      {"korean": "잠시 기다리십시오.", "roman": "Jamsi gidarisipsio.", "meaning": "請稍候。"},
+      {"korean": "안전벨트를 매십시오.", "roman": "Anjeonbelteureul maesipsio.", "meaning": "請繫上安全帶。"}
     ],
     "tip": "比 (으)세요 更正式，日常朋友對話通常不會使用。"
   },
@@ -515,88 +330,80 @@
     "description": "用來尊敬句子的主語，常搭配尊敬語動詞或句尾使用。",
     "usage": "以 께서 取代一般主語助詞 이/가。",
     "examples": [
-      {
-        "korean": "선생님께서 오세요.",
-        "roman": "Seonsaengnimkkeseo oseyo.",
-        "meaning": "老師來了。"
-      },
-      {
-        "korean": "할머니께서 주무세요.",
-        "roman": "Halmeonikkeseo jumuseyo.",
-        "meaning": "奶奶正在睡覺。"
-      }
+      {"korean": "선생님께서 오세요.", "roman": "Seonsaengnimkkeseo oseyo.", "meaning": "老師來了。"},
+      {"korean": "할머니께서 주무세요.", "roman": "Halmeonikkeseo jumuseyo.", "meaning": "奶奶正在睡覺。"}
     ],
     "tip": "께서 用於尊敬主語；주무시다 是 자다（睡覺）的尊敬語。"
   },
   {
     "id": 25,
     "category": "basic",
-    "title": "이에요 / 예요",
-    "meaning": "是……（禮貌體）",
-    "form": "有收音的名詞 + 이에요；沒有收音的名詞 + 예요",
-    "description": "用於名詞後，表示某人或某物是什麼，是日常對話常見的禮貌表達。",
-    "usage": "책이에요（是書）、의사예요（是醫生）。",
+    "title": "이 / 그 / 저",
+    "meaning": "這個、那個、那邊的",
+    "form": "이 / 그 / 저 + 名詞",
+    "description": "用來指示人或事物的位置，依照與說話者的距離選擇不同形式。",
+    "usage": "이 表示靠近說話者；그 表示靠近聽話者或前面提過的事物；저 表示離雙方都較遠的事物。",
     "examples": [
-      {"korean": "저는 학생이에요.", "roman": "Jeoneun haksaengieyo.", "meaning": "我是學生。"},
-      {"korean": "여기는 학교예요.", "roman": "Yeogineun hakgyoyeyo.", "meaning": "這裡是學校。"}
+      {"korean": "이 책은 제 책이에요.", "roman": "I chaegeun je chaegieyo.", "meaning": "這本書是我的書。"},
+      {"korean": "저 사람은 누구예요?", "roman": "Jeo sarameun nuguyeyo?", "meaning": "那個人是誰？"}
     ],
-    "tip": "依名詞最後是否有收音，選擇 이에요 或 예요。"
+    "tip": "이것、그것、저것 分別表示這個、那個及遠處的那個物品。"
   },
   {
     "id": 26,
     "category": "basic",
-    "title": "이 / 가 아니에요",
-    "meaning": "不是……",
-    "form": "有收音的名詞 + 이 아니에요；沒有收音的名詞 + 가 아니에요",
-    "description": "用來否定名詞，表示某人或某物不是某個身分或事物。",
-    "usage": "학생이 아니에요（不是學生）、의사가 아니에요（不是醫生）。",
+    "title": "이에요 / 예요 的疑問句",
+    "meaning": "是……嗎？",
+    "form": "名詞 + 이에요? / 예요?",
+    "description": "將名詞判斷句轉為疑問句，用來詢問對方的身分或事物。",
+    "usage": "有收音的名詞使用 이에요?，沒有收音的名詞使用 예요?。",
     "examples": [
-      {"korean": "저는 선생님이 아니에요.", "roman": "Jeoneun seonsaengnimi anieyo.", "meaning": "我不是老師。"},
-      {"korean": "이것은 제 가방이 아니에요.", "roman": "Igeoseun je gabangi anieyo.", "meaning": "這不是我的包包。"}
+      {"korean": "학생이에요?", "roman": "Haksaengieyo?", "meaning": "是學生嗎？"},
+      {"korean": "여기는 식당이에요?", "roman": "Yeogineun sikdang-ieyo?", "meaning": "這裡是餐廳嗎？"}
     ],
-    "tip": "아니에요 前面使用主格助詞 이 或 가。"
+    "tip": "口語中通常透過句尾語調上揚來表達疑問。"
   },
   {
     "id": 27,
     "category": "basic",
-    "title": "있어요 / 없어요",
-    "meaning": "有／沒有、在／不在",
-    "form": "名詞 + 이/가 있어요 或 없어요",
-    "description": "表示物品存在、擁有某物，或某人某物是否在某個地方。",
-    "usage": "친구가 있어요（有朋友）、시간이 없어요（沒有時間）。",
+    "title": "이거 / 그거 / 저거",
+    "meaning": "這個、那個、那邊那個",
+    "form": "이거 / 그거 / 저거",
+    "description": "這些是指示代名詞，可直接代替物品名稱，不需要再接名詞。",
+    "usage": "이거 指靠近說話者的物品；그거 指靠近聽話者或已提過的物品；저거 指較遠的物品。",
     "examples": [
-      {"korean": "오늘 시간이 있어요.", "roman": "Oneul sigani isseoyo.", "meaning": "今天有時間。"},
-      {"korean": "책상 위에 책이 있어요.", "roman": "Chaeksang wie chaegi isseoyo.", "meaning": "桌上有書。"}
+      {"korean": "이거 뭐예요?", "roman": "Igeo mwoyeyo?", "meaning": "這是什麼？"},
+      {"korean": "저거 주세요.", "roman": "Jeogeo juseyo.", "meaning": "請給我那個。"}
     ],
-    "tip": "없어요 是 있어요 的否定形式，也可表示缺少或不存在。"
+    "tip": "이것、그것、저것 是較完整的形式，이거、그거、저거 常見於日常口語。"
   },
   {
     "id": 28,
     "category": "basic",
-    "title": "고 싶어요",
-    "meaning": "想要做……",
-    "form": "動詞詞幹 + 고 싶어요",
-    "description": "表示說話者想做某件事情，常用於表達願望。",
-    "usage": "먹다 → 먹고 싶어요（想吃）、가다 → 가고 싶어요（想去）。",
+    "title": "(으)ㄹ까요?",
+    "meaning": "要不要……？、……好嗎？",
+    "form": "有收音的動詞詞幹 + 을까요?；沒有收音的動詞詞幹 + ㄹ까요?",
+    "description": "用來提出建議、詢問對方意見，或推測某件事情。",
+    "usage": "有收音時加 을까요?，沒有收音時加 ㄹ까요?；以 ㄹ 收音結尾時直接加 까요?。",
     "examples": [
-      {"korean": "한국에 가고 싶어요.", "roman": "Hanguge gago sipeoyo.", "meaning": "我想去韓國。"},
-      {"korean": "한국 음식을 먹고 싶어요.", "roman": "Hanguk eumsigeul meokgo sipeoyo.", "meaning": "我想吃韓國料理。"}
+      {"korean": "같이 갈까요?", "roman": "Gachi galkkayo?", "meaning": "要一起去嗎？"},
+      {"korean": "커피를 마실까요?", "roman": "Keopireul masilkkayo?", "meaning": "要喝咖啡嗎？"}
     ],
-    "tip": "고 싶어요 通常表達第一人稱的願望，描述他人願望時常使用 고 싶어해요。"
+    "tip": "常用於邀請或提出建議，語氣比直接命令更委婉。"
   },
   {
     "id": 29,
     "category": "basic",
-    "title": "아/어 주세요",
-    "meaning": "請幫我做……",
-    "form": "動詞詞幹 + 아/어 주세요",
-    "description": "用於向他人提出禮貌請求，希望對方幫忙做某件事。",
-    "usage": "기다리다 → 기다려 주세요（請等一下）。",
+    "title": "(으)ㄹ래요",
+    "meaning": "想要……、要不要……",
+    "form": "有收音的動詞詞幹 + 을래요；沒有收音的動詞詞幹 + ㄹ래요",
+    "description": "用來表達自己的意願，也可以詢問對方想做什麼。",
+    "usage": "有收音時加 을래요，沒有收音時加 ㄹ래요；以 ㄹ 收音結尾時直接加 래요。",
     "examples": [
-      {"korean": "천천히 말해 주세요.", "roman": "Cheoncheonhi malhae juseyo.", "meaning": "請慢慢說。"},
-      {"korean": "사진을 찍어 주세요.", "roman": "Sajineul jjigeo juseyo.", "meaning": "請幫我拍照。"}
+      {"korean": "저는 물을 마실래요.", "roman": "Jeoneun mureul masillaeyo.", "meaning": "我想喝水。"},
+      {"korean": "같이 먹을래요?", "roman": "Gachi meogeullaeyo?", "meaning": "要一起吃嗎？"}
     ],
-    "tip": "比直接使用命令句更有禮貌，常用於日常請求。"
+    "tip": "主要用於表達個人意願或詢問對方意願，通常用於日常對話。"
   },
   {
     "id": 30,
@@ -605,12 +412,12 @@
     "meaning": "可以／不可以……",
     "form": "動詞詞幹 + ㄹ/을 수 있어요 或 없어요",
     "description": "表示是否有能力或條件完成某個動作。",
-    "usage": "有收音時加 을 수 있어요，沒有收音時加 ㄹ 수 있어요。",
+    "usage": "有收音時通常加 을 수 있어요，沒有收音時加 ㄹ 수 있어요；以 ㄹ 收音結尾時直接加 수 있어요。",
     "examples": [
       {"korean": "한국어를 읽을 수 있어요.", "roman": "Hangugeoreul ilgeul su isseoyo.", "meaning": "我會讀韓文。"},
       {"korean": "오늘 만날 수 없어요.", "roman": "Oneul mannal su eopseoyo.", "meaning": "今天不能見面。"}
     ],
-    "tip": "읽다 → 읽을 수 있어요；가다 → 갈 수 있어요。"
+    "tip": "읽다 → 읽을 수 있어요；가다 → 갈 수 있어요；살다 → 살 수 있어요。"
   },
   {
     "id": 31,
@@ -633,40 +440,40 @@
     "meaning": "如果……",
     "form": "有收音的詞幹 + 으면；沒有收音的詞幹 + 면",
     "description": "表示假設或條件，相當於中文的「如果」。",
-    "usage": "먹다 → 먹으면；가다 → 가면。",
+    "usage": "一般有收音加 으면，沒有收音加 면；以 ㄹ 收音結尾時直接加 면。",
     "examples": [
       {"korean": "시간이 있으면 만나요.", "roman": "Sigani isseumyeon mannayo.", "meaning": "如果有時間就見面吧。"},
       {"korean": "비가 오면 집에 있을 거예요.", "roman": "Biga omyeon jibe isseul geoyeyo.", "meaning": "如果下雨，我會待在家。"}
     ],
-    "tip": "部分不規則動詞或形容詞接續時會發生變化。"
+    "tip": "먹다 → 먹으면；가다 → 가면；살다 → 살면。部分不規則詞幹接續時也會發生變化。"
   },
   {
     "id": 33,
     "category": "particle",
-    "title": "에",
-    "meaning": "在、到、向",
-    "form": "場所或時間名詞 + 에",
-    "description": "表示動作發生的目的地、存在的位置或時間點。",
-    "usage": "학교에 가요（去學校）、세 시에 만나요（三點見面）。",
+    "title": "의",
+    "meaning": "的、所有格助詞",
+    "form": "名詞 + 의 + 名詞",
+    "description": "用來表示所屬或關係，相當於中文的「的」。",
+    "usage": "放在表示擁有者或所屬對象的名詞後面。",
     "examples": [
-      {"korean": "아침에 운동해요.", "roman": "Achime undonghaeyo.", "meaning": "早上運動。"},
-      {"korean": "집에 있어요.", "roman": "Jibe isseoyo.", "meaning": "在家。"}
+      {"korean": "이것은 제 친구의 책이에요.", "roman": "Igeoseun je chinguui chaegieyo.", "meaning": "這是我朋友的書。"},
+      {"korean": "한국의 음식은 맛있어요.", "roman": "Hangugui eumsigeun masisseoyo.", "meaning": "韓國的食物很好吃。"}
     ],
-    "tip": "表示移動動作的目的地或存在的位置時常使用 에。"
+    "tip": "나의 在日常口語中常縮寫成 내；저의 常縮寫成 제。"
   },
   {
     "id": 34,
     "category": "particle",
-    "title": "에서",
-    "meaning": "在……（動作發生地）",
-    "form": "場所名詞 + 에서",
-    "description": "表示某個動作或活動進行的場所。",
-    "usage": "학교에서 공부해요（在學校讀書）。",
+    "title": "(으)로",
+    "meaning": "往……、用……、以……",
+    "form": "有收音的名詞 + 으로；沒有收音的名詞 + 로",
+    "description": "可表示移動方向、使用的工具或方法，也能表示材料或身分。",
+    "usage": "一般有收音加 으로，沒有收音加 로；以 ㄹ 收音結尾時也使用 로。",
     "examples": [
-      {"korean": "식당에서 밥을 먹어요.", "roman": "Sikdangeseo babeul meogeoyo.", "meaning": "在餐廳吃飯。"},
-      {"korean": "도서관에서 책을 읽어요.", "roman": "Doseogwaneseo chaegeul ilgeoyo.", "meaning": "在圖書館看書。"}
+      {"korean": "오른쪽으로 가세요.", "roman": "Oreunjjogeuro gaseyo.", "meaning": "請往右邊走。"},
+      {"korean": "버스로 학교에 가요.", "roman": "Beoseuro hakgyoe gayo.", "meaning": "搭公車去學校。"}
     ],
-    "tip": "簡單區分：에 常表示存在或目的地；에서 常表示動作發生的地點。"
+    "tip": "읽다 等詞幹以 ㄹ 收音結尾時，接 로，例如 연필로（用鉛筆）。"
   },
   {
     "id": 35,
@@ -703,7 +510,7 @@
     "meaning": "到……為止、甚至",
     "form": "名詞 + 까지",
     "description": "表示時間、地點或範圍的終點，也可表示包含在內。",
-    "usage": "세 시까지（三點以前／到三點為止）。",
+    "usage": "세 시까지（三點為止）。",
     "examples": [
       {"korean": "오늘 밤까지 일해요.", "roman": "Oneul bamkkaji ilhaeyo.", "meaning": "工作到今天晚上。"},
       {"korean": "학교까지 걸어가요.", "roman": "Hakgyokkaji georeogayo.", "meaning": "走路到學校。"}
@@ -755,16 +562,16 @@
   {
     "id": 41,
     "category": "verb",
-    "title": "지 않아요",
-    "meaning": "不……（否定）",
-    "form": "動詞或形容詞詞幹 + 지 않아요",
-    "description": "用來否定動作或狀態，相當於中文的「不」。",
-    "usage": "먹다 → 먹지 않아요；바쁘다 → 바쁘지 않아요。",
+    "title": "지만",
+    "meaning": "但是、雖然……",
+    "form": "動詞或形容詞詞幹 + 지만",
+    "description": "用來連接兩個意思相反或形成對比的內容，相當於中文的「但是」。",
+    "usage": "去掉動詞或形容詞原形的 다，再加上 지만。",
     "examples": [
-      {"korean": "저는 커피를 마시지 않아요.", "roman": "Jeoneun keopireul masiji anayo.", "meaning": "我不喝咖啡。"},
-      {"korean": "오늘은 춥지 않아요.", "roman": "Oneureun chupji anayo.", "meaning": "今天不冷。"}
+      {"korean": "비싸지만 맛있어요.", "roman": "Bissajiman masisseoyo.", "meaning": "雖然貴，但是很好吃。"},
+      {"korean": "바쁘지만 공부해요.", "roman": "Bappeujiman gongbuhaeyo.", "meaning": "雖然忙，但是還是讀書。"}
     ],
-    "tip": "比 안 + 動詞的形式稍完整，常見於口語及書面表達。"
+    "tip": "지만 前後通常連接兩個形成對比的內容。"
   },
   {
     "id": 42,
@@ -815,7 +622,7 @@
     "meaning": "曾經試過……",
     "form": "動詞詞幹 + 아/어 봤어요",
     "description": "表示過去曾經嘗試或體驗某個動作。",
-    "usage": "먹다 → 먹어 봤어요（吃過看看／曾經吃過）。",
+    "usage": "먹다 → 먹어 봤어요（曾經吃過）。",
     "examples": [
       {"korean": "한국 음식을 먹어 봤어요.", "roman": "Hanguk eumsigeul meogeo bwasseoyo.", "meaning": "曾經吃過韓國料理。"},
       {"korean": "제주도에 가 봤어요.", "roman": "Jejudo-e ga bwasseoyo.", "meaning": "曾經去過濟州島。"}
@@ -895,30 +702,30 @@
   {
     "id": 51,
     "category": "tense",
-    "title": "았어요 / 었어요",
-    "meaning": "過去式（禮貌體）",
-    "form": "動詞或形容詞詞幹 + 았어요 / 었어요",
-    "description": "表示已經發生或完成的事情，也可描述過去的狀態。",
-    "usage": "詞幹母音為 ㅏ、ㅗ 時通常使用 았어요，其餘通常使用 었어요。",
+    "title": "아/어서",
+    "meaning": "因為……所以……、接著……",
+    "form": "動詞或形容詞詞幹 + 아/어서",
+    "description": "可用來表示原因，也可以連接前後順序相連的動作。",
+    "usage": "詞幹母音為 ㅏ、ㅗ 時通常使用 아서，其餘通常使用 어서；하다 變成 해서。",
     "examples": [
-      {"korean": "어제 영화를 봤어요.", "roman": "Eoje yeonghwareul bwasseoyo.", "meaning": "昨天看了電影。"},
-      {"korean": "아침에 밥을 먹었어요.", "roman": "Achime babeul meogeosseoyo.", "meaning": "早上吃了飯。"}
+      {"korean": "배가 아파서 병원에 가요.", "roman": "Baega apaseo byeongwone gayo.", "meaning": "因為肚子痛，所以去醫院。"},
+      {"korean": "집에 가서 쉬어요.", "roman": "Jibe gaseo swieoyo.", "meaning": "回家後休息。"}
     ],
-    "tip": "部分動詞會發生縮約，例如 가다 → 갔어요、오다 → 왔어요。"
+    "tip": "表示原因時，後句通常不直接使用命令或共同行動的提議句尾。"
   },
   {
     "id": 52,
     "category": "tense",
-    "title": "ㄹ/을 거예요",
-    "meaning": "將會……、打算……",
-    "form": "有收音的動詞詞幹 + 을 거예요；沒有收音的動詞詞幹 + ㄹ 거예요",
-    "description": "表示未來計畫、預測或打算進行的事情。",
-    "usage": "먹다 → 먹을 거예요；가다 → 갈 거예요。",
+    "title": "(으)니까",
+    "meaning": "因為……所以……",
+    "form": "有收音的詞幹 + 으니까；沒有收音的詞幹 + 니까",
+    "description": "表示原因或理由，也常用於提出建議、命令或提醒。",
+    "usage": "有收音時加 으니까，沒有收音時加 니까；以 ㄹ 收音結尾時直接加 니까。",
     "examples": [
-      {"korean": "내일 친구를 만날 거예요.", "roman": "Naeil chingureul mannal geoyeyo.", "meaning": "明天要見朋友。"},
-      {"korean": "주말에 쉴 거예요.", "roman": "Jumare swil geoyeyo.", "meaning": "週末會休息。"}
+      {"korean": "비가 오니까 우산을 가져가세요.", "roman": "Biga onikka usaneul gajyeogaseyo.", "meaning": "因為下雨，請帶雨傘。"},
+      {"korean": "시간이 없으니까 빨리 가요.", "roman": "Sigani eopseunikka ppalli gayo.", "meaning": "因為沒有時間，所以快點走吧。"}
     ],
-    "tip": "表示未來計畫時很常見，也可用來推測未來。"
+    "tip": "먹다 → 먹으니까；가다 → 가니까；살다 → 사니까。"
   },
   {
     "id": 53,
@@ -972,32 +779,32 @@
     "usage": "공부하다 → 공부하는 중이에요（正在讀書）。",
     "examples": [
       {"korean": "지금 회의하는 중이에요.", "roman": "Jigeum hoeuihaneun jungieyo.", "meaning": "現在正在開會。"},
-      {"korean": "점심을 먹는 중이에요.", "roman": "Jeomsimeul meongneun jungieyo.", "meaning": "正在吃午餐。"}
+      {"korean": "점심을 먹는 중이에요.", "roman": "Jeomsimeul meokneun jungieyo.", "meaning": "正在吃午餐。"}
     ],
     "tip": "常搭配 지금，表示目前正在進行的動作。"
   },
   {
     "id": 57,
     "category": "honorific",
-    "title": "으세요 / 세요",
-    "meaning": "敬語命令或請求",
-    "form": "有收音的動詞詞幹 + 으세요；沒有收音的動詞詞幹 + 세요",
-    "description": "用於禮貌地請對方做某件事，也可用於尊敬對方的動作。",
-    "usage": "앉다 → 앉으세요（請坐）；가다 → 가세요（請去）。",
+    "title": "(으)ㄹ게요",
+    "meaning": "我會……、我來……",
+    "form": "有收音的動詞詞幹 + 을게요；沒有收音的動詞詞幹 + ㄹ게요",
+    "description": "表示說話者當下做出的決定、承諾或願意採取的行動。",
+    "usage": "有收音時加 을게요，沒有收音時加 ㄹ게요；以 ㄹ 收音結尾時直接加 게요。",
     "examples": [
-      {"korean": "여기에 앉으세요.", "roman": "Yeogie anjeuseyo.", "meaning": "請坐這裡。"},
-      {"korean": "먼저 가세요.", "roman": "Meonjeo gaseyo.", "meaning": "請先走。"}
+      {"korean": "제가 전화할게요.", "roman": "Jega jeonhwahalgeyo.", "meaning": "我來打電話。"},
+      {"korean": "내일 일찍 올게요.", "roman": "Naeil iljjik olgeyo.", "meaning": "我明天會早點來。"}
     ],
-    "tip": "若用於描述主語的動作，通常帶有尊敬語氣；也常用於禮貌指示。"
+    "tip": "通常用於第一人稱，表達自己願意做某事或向對方作出承諾。"
   },
   {
     "id": 58,
     "category": "honorific",
-    "title": "으시 / 시",
+    "title": "(으)시-",
     "meaning": "尊敬語詞綴",
     "form": "有收音的動詞或形容詞詞幹 + 으시；沒有收音的詞幹 + 시",
     "description": "加在動詞或形容詞詞幹後，表示尊敬句子的主語。",
-    "usage": "읽다 → 읽으세요；가다 → 가세요。",
+    "usage": "읽다 → 읽으시다；가다 → 가시다。",
     "examples": [
       {"korean": "선생님이 오세요.", "roman": "Seonsaengnimi oseyo.", "meaning": "老師來了。"},
       {"korean": "할머니는 주무세요.", "roman": "Halmeonineun jumuseyo.", "meaning": "奶奶在睡覺。"}
@@ -1010,7 +817,7 @@
     "title": "께",
     "meaning": "給、對（尊敬對象）",
     "form": "需要尊敬的人物名詞 + 께",
-    "description": "에게的敬語形式，用於表示動作的對象是需要尊敬的人。",
+    "description": "에게 的敬語形式，用於表示動作的對象是需要尊敬的人。",
     "usage": "선생님께（給老師）。",
     "examples": [
       {"korean": "할머니께 선물을 드렸어요.", "roman": "Halmeonikke seonmureul deuryeosseoyo.", "meaning": "送禮物給奶奶。"},
@@ -1023,12 +830,12 @@
     "category": "honorific",
     "title": "드리다",
     "meaning": "給（敬語）",
-    "form": "名詞 + 을/를 + 드리다",
-    "description": "주다 的敬語形式，當接受者是需要尊敬的人時使用。",
-    "usage": "선물을 드리다（送禮物）。",
+    "form": "接受者 + 께 + 物品 + 을/를 + 드리다",
+    "description": "주다 的謙恭敬語形式，當接受者是需要尊敬的人時使用。",
+    "usage": "선생님께 선물을 드리다（送禮物給老師）。",
     "examples": [
       {"korean": "부모님께 꽃을 드렸어요.", "roman": "Bumonimkke kkocheul deuryeosseoyo.", "meaning": "送花給父母。"},
-      {"korean": "선생님께 편지를 드릴 거예요.", "roman": "Seonsaengnimkke pyeonjireul deuril geoyeyo.", "meaning": "我會寫信給老師。"}
+      {"korean": "선생님께 편지를 드릴 거예요.", "roman": "Seonsaengnimkke pyeonjireul deuril geoyeyo.", "meaning": "我會把信交給老師。"}
     ],
     "tip": "드리다 是 주다 的謙恭敬語形式，表示尊重接受者。"
   }

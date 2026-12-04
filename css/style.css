@@ -2576,7 +2576,8 @@ body {
 }
 
 .conversation-play-all,
-.conversation-stop-all {
+.conversation-stop-all,
+.alphabet-speak-button {
     padding: 9px 15px;
     border: none;
     border-radius: 20px;
@@ -2699,5 +2700,121 @@ body {
 
     .conversation-bubble {
         padding: 12px;
+    }
+}
+
+
+/* ================================
+   韓文字母：展開內容精簡排版
+================================ */
+
+/* 展開時橫跨整列 */
+.alphabet-card-wrapper.active {
+    grid-column: 1 / -1;
+}
+
+/* 詳細資訊改為三欄 */
+.alphabet-inline-detail {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    padding: 12px;
+    text-align: left;
+}
+
+/* 分隔線橫跨整列 */
+.alphabet-inline-detail .inline-detail-divider {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+/* 每個詳細資訊區塊 */
+.alphabet-detail-section {
+    min-width: 0;
+    padding: 12px;
+    background: #fff7f9;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* 區塊標題 */
+.alphabet-detail-section h3 {
+    font-size: 14px;
+    margin: 0 0 8px;
+    color: #a95470;
+}
+
+/* 說明文字 */
+.alphabet-detail-section p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 4px 0;
+}
+
+/* 主要字母名稱 */
+.alphabet-detail-main {
+    font-size: 22px !important;
+    font-weight: bold;
+    color: #bd6680 !important;
+}
+
+/* 發音提醒 */
+.alphabet-pronunciation-note {
+    padding: 8px;
+    margin-top: 6px;
+    background: #fff0f5;
+    border-radius: 8px;
+    width: 100%;
+}
+
+/* 組合發音示範 */
+.alphabet-detail-section .inline-detail-example {
+    width: 100%;
+    margin: 4px 0 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* 播放按鈕 */
+.alphabet-speak-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-top: auto;
+    padding: 8px 13px;
+    border: none;
+    border-radius: 20px;
+    background: #f5d5e2;
+    color: #934767;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.alphabet-speak-button:hover {
+    background: #edbfd2;
+    transform: translateY(-1px);
+}
+
+/* 手機版 */
+@media (max-width: 768px) {
+    .alphabet-inline-detail {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 10px;
+    }
+}
+
+/* 窄螢幕 */
+@media (max-width: 400px) {
+    .alphabet-inline-detail {
+        grid-template-columns: 1fr;
+    }
+
+    .alphabet-detail-section {
+        padding: 10px;
     }
 }

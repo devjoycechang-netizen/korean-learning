@@ -153,11 +153,14 @@ function renderVocabularyList() {
         detail.append(divider, category, description);
 
         card.addEventListener("click", () => {
+
+            // 再次點擊同一張卡片：重新播放，不收合
             if (selectedWord === item) {
-                closeVocabularyDetail();
+                speakVocabulary(item.word);
                 return;
             }
 
+            // 點擊其他單字：切換卡片並播放
             openVocabularyDetail(item, wrapper, detail, card);
         });
 

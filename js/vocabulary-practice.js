@@ -41,17 +41,28 @@ async function loadQuizWords() {
         const data = await response.json();
 
         allWords = data.flatMap(category =>
-            category.items
+            category.items.map(item => ({
+                ...item,
+                category: category.category,
+                categoryName: category.categoryName
+            }))
+        ).filter(item =>
+            item.word && item.roman && item.meaning
         );
 
-        if (allWords.length < 4) {
-            throw new Error("單字數量不足，至少需要 4 個單字才能測驗。");
+        const uniqueMeanings = new Set(
+            allWords.map(item => item.meaning)
+        );
+
+        if (allWords.length < 4 || uniqueMeanings.size < 4) {
+            throw new Error("有效單字或不同中文意思不足，至少需要 4 個。");
         }
 
         startButton.disabled = false;
 
     } catch (error) {
-        console.error(error);
+        console.error("單字測驗資料載入失敗：", error);
+
         quizStart.innerHTML = `
             <h3>單字資料載入失敗</h3>
             <p>${error.message}</p>
@@ -61,7 +72,16 @@ async function loadQuizWords() {
 
 // 隨機排序
 function shuffleArray(array) {
-    return [...array].sort(() => Math.random() - 0.5);
+    const shuffled = [...array];
+
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+
+        [shuffled[i], shuffled[j]] =
+            [shuffled[j], shuffled[i]];
+    }
+
+    return shuffled;
 }
 
 // 開始測驗
@@ -70,7 +90,7 @@ function startQuiz() {
 
     const shuffledWords = shuffleArray(allWords);
 
-    // 單字不足 10 個時，使用全部可用單字
+    // 隨機抽取最多 10 題
     quizQuestions = shuffledWords.slice(
         0,
         Math.min(QUESTION_COUNT, shuffledWords.length)
@@ -78,6 +98,9 @@ function startQuiz() {
 
     currentQuestionIndex = 0;
     correctCount = 0;
+    answered = false;
+
+    nextButton.textContent = "下一題";
 
     quizStart.hidden = true;
     quizResult.hidden = true;
@@ -107,15 +130,33 @@ function showQuestion() {
     quizFeedback.className = "quiz-feedback";
 
     nextButton.hidden = true;
+    nextButton.textContent = "下一題";
+
     quizOptions.innerHTML = "";
 
+    // 排除正確答案，並避免中文意思重複
     const wrongOptions = shuffleArray(
-        allWords.filter(item => item.word !== question.word)
-    ).slice(0, 3);
+        allWords.filter(item =>
+            item.word !== question.word &&
+            item.meaning !== question.meaning
+        )
+    );
+
+    const uniqueWrongOptions = [];
+    const usedMeanings = new Set([question.meaning]);
+
+    wrongOptions.forEach(item => {
+        if (!usedMeanings.has(item.meaning) &&
+            uniqueWrongOptions.length < 3) {
+
+            uniqueWrongOptions.push(item);
+            usedMeanings.add(item.meaning);
+        }
+    });
 
     const options = shuffleArray([
         question,
-        ...wrongOptions
+        ...uniqueWrongOptions
     ]);
 
     options.forEach(option => {
@@ -123,6 +164,8 @@ function showQuestion() {
 
         button.className = "quiz-option";
         button.textContent = option.meaning;
+        button.dataset.correct =
+            option.word === question.word ? "true" : "false";
 
         button.addEventListener("click", () => {
             checkAnswer(option, question, button);
@@ -143,7 +186,7 @@ function checkAnswer(selected, question, selectedButton) {
     buttons.forEach(button => {
         button.disabled = true;
 
-        if (button.textContent === question.meaning) {
+        if (button.dataset.correct === "true") {
             button.classList.add("correct");
         }
     });
@@ -211,15 +254,30 @@ function showResult() {
     }
 }
 
+// 重新測驗
+function restartQuiz() {
+    currentQuestionIndex = 0;
+    correctCount = 0;
+    answered = false;
+    quizQuestions = [];
+
+    quizOptions.innerHTML = "";
+    quizFeedback.textContent = "";
+    quizScore.textContent = "目前答對：0 題";
+    quizProgressFill.style.width = "0%";
+
+    nextButton.textContent = "下一題";
+    nextButton.hidden = true;
+
+    quizResult.hidden = true;
+    quizContainer.hidden = true;
+    quizStart.hidden = false;
+}
+
 // 綁定按鈕
 startButton.addEventListener("click", startQuiz);
 nextButton.addEventListener("click", goToNextQuestion);
-
-restartButton.addEventListener("click", () => {
-    quizResult.hidden = true;
-    quizStart.hidden = false;
-    nextButton.textContent = "下一題";
-});
+restartButton.addEventListener("click", restartQuiz);
 
 // 初始化
 startButton.disabled = true;
